@@ -1,13 +1,9 @@
 {
   "version": 1,
-  "entries": {
-    "dawd-renamed": {
-      "code": "NF-YWRA9943",
-      "revision": 1,
-      "shared": true,
-      "owned": false
-    }
-  },
-  "hidden": [],
-  "updated_at": 1795952578901
+  "entries": {},
+  "hidden": [
+    "dawd-renamed",
+    "NF-YWRA9943"
+  ],
+  "updated_at": 1795952579954
 }
