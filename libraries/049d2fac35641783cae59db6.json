@@ -8,7 +8,9 @@
       "owned": true
     }
   },
-  "hidden": [],
+  "hidden": [
+    "Anarchia-Pro-AutoMarket"
+  ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
     "format": "nufis-profile",
@@ -3593,5 +3595,5 @@
       }
     }
   },
-  "updated_at": 1795963299759
+  "updated_at": 1795963320887
 }
