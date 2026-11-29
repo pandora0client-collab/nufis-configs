@@ -1,7 +1,7 @@
 {
   "version": 1,
   "entries": {
-    "dawd-test": {
+    "dawd-renamed": {
       "code": "NF-YWRA9943",
       "revision": 1,
       "shared": true,
@@ -9,5 +9,5 @@
     }
   },
   "hidden": [],
-  "updated_at": 1795952331711
+  "updated_at": 1795952332917
 }
