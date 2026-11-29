@@ -642,7 +642,7 @@
         }
       },
       "Auto Dripstone": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 15,
@@ -849,7 +849,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -3242,5 +3242,5 @@
       }
     }
   },
-  "updated_at": 1795982026354
+  "updated_at": 1795982126181
 }
