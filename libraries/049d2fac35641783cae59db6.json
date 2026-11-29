@@ -912,7 +912,7 @@
         }
       },
       "Trap": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 25,
@@ -3616,5 +3616,5 @@
       }
     }
   },
-  "updated_at": 1795964645360
+  "updated_at": 1795965070857
 }
