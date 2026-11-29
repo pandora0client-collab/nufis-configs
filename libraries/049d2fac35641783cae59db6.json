@@ -1432,7 +1432,7 @@
         "additionalBinds": [],
         "options": {
           "Show Server": true,
-          "Show Username": false
+          "Show Username": true
         }
       },
       "Spinbot": {
@@ -3616,5 +3616,5 @@
       }
     }
   },
-  "updated_at": 1795965070857
+  "updated_at": 1795967062401
 }
