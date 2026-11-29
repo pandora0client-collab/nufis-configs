@@ -642,7 +642,7 @@
         }
       },
       "Auto Dripstone": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 15,
@@ -653,7 +653,7 @@
         "additionalBinds": [],
         "options": {
           "Fast place": true,
-          "Place delay": 0.0
+          "Place delay": 10.913577650666412
         }
       },
       "Swing Animation": {
@@ -849,7 +849,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -3242,5 +3242,5 @@
       }
     }
   },
-  "updated_at": 1795982126181
+  "updated_at": 1795982229861
 }
