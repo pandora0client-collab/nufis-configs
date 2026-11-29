@@ -435,7 +435,7 @@
         }
       },
       "Item ESP": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3242,5 +3242,5 @@
       }
     }
   },
-  "updated_at": 1795979280434
+  "updated_at": 1795981491739
 }
