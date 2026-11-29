@@ -1021,7 +1021,7 @@
         }
       },
       "Backtrack": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 29,
@@ -1212,7 +1212,7 @@
         }
       },
       "Fake Player": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 12,
@@ -3598,5 +3598,5 @@
       }
     }
   },
-  "updated_at": 1795964287370
+  "updated_at": 1795964448642
 }
