@@ -10,7 +10,8 @@
   },
   "hidden": [
     "Anarchia-Pro-AutoMarket",
-    "Default-Nufis-1-0-4"
+    "Default-Nufis-1-0-4",
+    "Legit-PvP-Movement"
   ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
@@ -3596,5 +3597,5 @@
       }
     }
   },
-  "updated_at": 1795963322759
+  "updated_at": 1795963325636
 }
