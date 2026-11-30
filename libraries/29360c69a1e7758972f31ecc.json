@@ -866,7 +866,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Grim",
+          "Rotation": "Ana",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -3246,5 +3246,5 @@
       }
     }
   },
-  "updated_at": 1796047663629
+  "updated_at": 1796047882057
 }
