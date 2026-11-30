@@ -854,7 +854,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -866,7 +866,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Ana",
+          "Rotation": "Grim",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -1212,7 +1212,7 @@
         }
       },
       "Fake Player": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 12,
@@ -3246,5 +3246,5 @@
       }
     }
   },
-  "updated_at": 1796043739610
+  "updated_at": 1796043831776
 }
