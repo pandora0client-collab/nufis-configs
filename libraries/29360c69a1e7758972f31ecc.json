@@ -9,7 +9,8 @@
     }
   },
   "hidden": [
-    "Anarchia-Pro-AutoMarket"
+    "Anarchia-Pro-AutoMarket",
+    "Default-Nufis-1-0-4"
   ],
   "defaultCode": "NF-DDANWQP5",
   "defaultProfile": {
@@ -3244,5 +3245,5 @@
       }
     }
   },
-  "updated_at": 1796040044897
+  "updated_at": 1796040046581
 }
