@@ -11,7 +11,8 @@
   "hidden": [
     "Anarchia-Pro-AutoMarket",
     "Default-Nufis-1-0-4",
-    "Legit-PvP-Movement"
+    "Legit-PvP-Movement",
+    "Modern-Combat-Crystal"
   ],
   "defaultCode": "NF-DDANWQP5",
   "defaultProfile": {
@@ -3246,5 +3247,5 @@
       }
     }
   },
-  "updated_at": 1796040047893
+  "updated_at": 1796040049277
 }
