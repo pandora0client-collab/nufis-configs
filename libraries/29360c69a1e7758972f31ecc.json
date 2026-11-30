@@ -854,7 +854,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1212,7 +1212,7 @@
         }
       },
       "Fake Player": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 12,
@@ -3247,5 +3247,5 @@
       }
     }
   },
-  "updated_at": 1796070344948
+  "updated_at": 1796070438257
 }
