@@ -866,7 +866,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Snap",
+          "Rotation": "Ana",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -3247,5 +3247,5 @@
       }
     }
   },
-  "updated_at": 1796069736072
+  "updated_at": 1796070344948
 }
