@@ -26,7 +26,7 @@
     "customSecondary": -1,
     "features": {
       "Interface": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -43,7 +43,7 @@
         }
       },
       "Name Protect": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -58,7 +58,7 @@
         }
       },
       "Watermark": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -77,7 +77,7 @@
         }
       },
       "Chat HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -92,7 +92,7 @@
         }
       },
       "Hotkeys": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -106,7 +106,7 @@
         }
       },
       "Target HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -122,7 +122,7 @@
         }
       },
       "Media": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -139,7 +139,7 @@
         }
       },
       "Radar": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -168,7 +168,7 @@
         }
       },
       "Potions": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -182,7 +182,7 @@
         }
       },
       "Armor": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -247,7 +247,7 @@
         }
       },
       "Item Physics": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -278,7 +278,7 @@
         }
       },
       "Hit Particles": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -388,7 +388,7 @@
         }
       },
       "Fullbright": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -402,7 +402,7 @@
         }
       },
       "Block Overlay": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -440,7 +440,7 @@
         }
       },
       "Item ESP": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -481,7 +481,7 @@
         "options": {}
       },
       "Players": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -499,7 +499,7 @@
         }
       },
       "Nametags": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -520,7 +520,7 @@
         }
       },
       "Target ESP": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -678,7 +678,7 @@
         }
       },
       "No Render": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -769,7 +769,7 @@
         "options": {}
       },
       "Crosshair": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -866,7 +866,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Ana",
+          "Rotation": "Snap",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -1007,7 +1007,7 @@
         }
       },
       "Performance": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1284,7 +1284,7 @@
         }
       },
       "Small Shield": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1320,7 +1320,7 @@
         }
       },
       "Post Processing": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1346,7 +1346,7 @@
         }
       },
       "Binds": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1360,7 +1360,7 @@
         }
       },
       "Cooldowns": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1388,7 +1388,7 @@
         }
       },
       "Inventory": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1402,7 +1402,7 @@
         }
       },
       "Notifications": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1421,7 +1421,7 @@
         }
       },
       "Discord RPC": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1508,7 +1508,7 @@
         }
       },
       "Hotbar Replacer": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 49,
@@ -1604,7 +1604,7 @@
         }
       },
       "Error Killer": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1882,7 +1882,7 @@
         }
       },
       "Auto Lever": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1899,7 +1899,7 @@
         }
       },
       "No Delay": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1950,7 +1950,7 @@
         "options": {}
       },
       "Coordinates": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2006,7 +2006,7 @@
         }
       },
       "Kill GIF": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2027,7 +2027,7 @@
         }
       },
       "Kill Effect": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2148,7 +2148,7 @@
         "options": {}
       },
       "Market HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2169,7 +2169,7 @@
         }
       },
       "HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2179,22 +2179,22 @@
         },
         "additionalBinds": [],
         "options": {
-          "Watermark": false,
-          "Chat HUD": false,
-          "Hotkeys": false,
-          "Target HUD": false,
-          "Media": false,
-          "Radar": false,
+          "Watermark": true,
+          "Chat HUD": true,
+          "Hotkeys": true,
+          "Target HUD": true,
+          "Media": true,
+          "Radar": true,
           "Hotbar": false,
-          "Potions": false,
-          "Armor": false,
-          "Binds": false,
-          "Cooldowns": false,
+          "Potions": true,
+          "Armor": true,
+          "Binds": true,
+          "Cooldowns": true,
           "Staff": false,
-          "Inventory": false,
-          "Notifications": false,
-          "Coordinates": false,
-          "Market HUD": false
+          "Inventory": true,
+          "Notifications": true,
+          "Coordinates": true,
+          "Market HUD": true
         }
       }
     },
@@ -3247,5 +3247,5 @@
       }
     }
   },
-  "updated_at": 1796069644707
+  "updated_at": 1796069736072
 }
