@@ -854,7 +854,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -2280,6 +2280,7 @@
       ]
     },
     "friends": [
+      "st3mpel_",
       "piotereq_2"
     ],
     "hotbarLayout": {
@@ -3246,5 +3247,5 @@
       }
     }
   },
-  "updated_at": 1796064934626
+  "updated_at": 1796066102175
 }
