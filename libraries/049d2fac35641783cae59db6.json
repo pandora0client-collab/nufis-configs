@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1487,7 +1487,7 @@
         }
       },
       "Auto Miner": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3607,5 +3607,5 @@
       }
     }
   },
-  "updated_at": 1796154867223
+  "updated_at": 1796155103916
 }
