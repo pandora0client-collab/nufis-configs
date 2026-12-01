@@ -1159,7 +1159,7 @@
         }
       },
       "Air Stuck": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 14,
@@ -3607,5 +3607,5 @@
       }
     }
   },
-  "updated_at": 1796154620121
+  "updated_at": 1796154761189
 }
