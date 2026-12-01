@@ -7,12 +7,6 @@
       "shared": true,
       "owned": true
     },
-    "Anarchia-Pro-AutoMarket": {
-      "code": "NF-DBLYR33K",
-      "revision": 1,
-      "shared": true,
-      "owned": true
-    },
     "Modern-Combat-Crystal": {
       "code": "NF-3X5XE4F4",
       "revision": 1,
@@ -27,7 +21,9 @@
     }
   },
   "hidden": [
-    "Legit-PvP-Movement"
+    "Legit-PvP-Movement",
+    "Anarchia-Pro-AutoMarket",
+    "NF-DBLYR33K"
   ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
@@ -2988,5 +2984,5 @@
       }
     }
   },
-  "updated_at": 1796148448579
+  "updated_at": 1796148451159
 }
