@@ -857,7 +857,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -2282,10 +2282,7 @@
         "details"
       ]
     },
-    "friends": [
-      "st3mpel_",
-      "piotereq_2"
-    ],
+    "friends": [],
     "hotbarLayout": {
       "0": {
         "item": "minecraft:cobweb",
@@ -3601,5 +3598,5 @@
       }
     }
   },
-  "updated_at": 1796148543443
+  "updated_at": 1796148783884
 }
