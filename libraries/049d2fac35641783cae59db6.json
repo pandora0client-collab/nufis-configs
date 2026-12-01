@@ -2,10 +2,10 @@
   "version": 1,
   "entries": {
     "dawd": {
-      "code": "NF-DJSU2MPG",
-      "revision": 1,
+      "code": "NF-YWRA9943",
+      "revision": 2,
       "shared": true,
-      "owned": true
+      "owned": false
     }
   },
   "hidden": [
@@ -2976,5 +2976,5 @@
       }
     }
   },
-  "updated_at": 1796148457852
+  "updated_at": 1796148486210
 }
