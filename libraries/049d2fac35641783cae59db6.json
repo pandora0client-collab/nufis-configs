@@ -12,18 +12,14 @@
       "revision": 1,
       "shared": true,
       "owned": true
-    },
-    "Default-Nufis-1-0-4": {
-      "code": "NF-2A3YWCJU",
-      "revision": 1,
-      "shared": true,
-      "owned": true
     }
   },
   "hidden": [
     "Legit-PvP-Movement",
     "Anarchia-Pro-AutoMarket",
-    "NF-DBLYR33K"
+    "NF-DBLYR33K",
+    "Default-Nufis-1-0-4",
+    "NF-2A3YWCJU"
   ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
@@ -2984,5 +2980,5 @@
       }
     }
   },
-  "updated_at": 1796148451159
+  "updated_at": 1796148453060
 }
