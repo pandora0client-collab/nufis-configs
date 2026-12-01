@@ -12,12 +12,17 @@
       "revision": 1,
       "shared": true,
       "owned": true
+    },
+    "Modern-Combat-Crystal": {
+      "code": "NF-3X5XE4F4",
+      "revision": 1,
+      "shared": true,
+      "owned": true
     }
   },
   "hidden": [
     "Default-Nufis-1-0-4",
-    "Legit-PvP-Movement",
-    "Modern-Combat-Crystal"
+    "Legit-PvP-Movement"
   ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
@@ -2978,5 +2983,5 @@
       }
     }
   },
-  "updated_at": 1796148442402
+  "updated_at": 1796148445611
 }
