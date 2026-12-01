@@ -29,7 +29,7 @@
     "customSecondary": -1,
     "features": {
       "Interface": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -46,7 +46,7 @@
         }
       },
       "Name Protect": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -61,7 +61,7 @@
         }
       },
       "Watermark": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -72,15 +72,15 @@
         "additionalBinds": [],
         "options": {
           "Username": true,
-          "FPS": false,
-          "Server": false,
-          "Ping": false,
-          "Speed": false,
+          "FPS": true,
+          "Server": true,
+          "Ping": true,
+          "Speed": true,
           "Scale": 1.0
         }
       },
       "Chat HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -91,11 +91,11 @@
         "additionalBinds": [],
         "options": {
           "Corners": 3.0,
-          "Scale": 1.0
+          "Scale": 1.05
         }
       },
       "Hotkeys": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -109,7 +109,7 @@
         }
       },
       "Target HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -121,11 +121,11 @@
         "options": {
           "Follow target": false,
           "Equipment": true,
-          "Scale": 1.0
+          "Scale": 1.06185302734375
         }
       },
       "Media": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -135,14 +135,14 @@
         },
         "additionalBinds": [],
         "options": {
-          "Style": "Compact",
+          "Style": "Mini",
           "Panel width": 232.0,
           "Linux player": "Auto",
           "Scale": 1.0
         }
       },
       "Radar": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -167,11 +167,11 @@
         },
         "additionalBinds": [],
         "options": {
-          "Scale": 1.0
+          "Scale": 1.456102294921875
         }
       },
       "Potions": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -185,7 +185,7 @@
         }
       },
       "Armor": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -211,7 +211,7 @@
         "options": {
           "Time": 18000.0,
           "Weather": "Clear",
-          "Sky": "Aurora",
+          "Sky": "Sunset",
           "Fog": 0.25
         }
       },
@@ -250,7 +250,7 @@
         }
       },
       "Item Physics": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -281,7 +281,7 @@
         }
       },
       "Hit Particles": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -391,7 +391,7 @@
         }
       },
       "Fullbright": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -405,7 +405,7 @@
         }
       },
       "Block Overlay": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -443,7 +443,7 @@
         }
       },
       "Item ESP": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -484,7 +484,7 @@
         "options": {}
       },
       "Players": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -502,7 +502,7 @@
         }
       },
       "Nametags": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -523,7 +523,7 @@
         }
       },
       "Target ESP": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -681,7 +681,7 @@
         }
       },
       "No Render": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -741,7 +741,7 @@
         }
       },
       "Cosmetics": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -751,7 +751,7 @@
         },
         "additionalBinds": [],
         "options": {
-          "MELEE": "Butterfly",
+          "MELEE": "None",
           "Knife Anim": "Default",
           "Dark Star Variant": "Devil",
           "BACKPACK": "None",
@@ -772,7 +772,7 @@
         "options": {}
       },
       "Crosshair": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -872,7 +872,7 @@
           "Rotation": "Ana",
           "Players": true,
           "Mobs": true,
-          "Animals": false,
+          "Animals": true,
           "Cancel sprint": true,
           "Perfect hits": false,
           "Smart hits": true,
@@ -942,7 +942,7 @@
           "Raycast": true,
           "Through Walls": true,
           "Auto Swap Back": true,
-          "Blocks Per Tick": 20.0,
+          "Blocks Per Tick": 1.0,
           "Render": true,
           "Obsidian": true,
           "Ender Chest": true,
@@ -959,8 +959,8 @@
           "Deepslate": true,
           "Cobbled Deepslate": true,
           "Blackstone": true,
-          "Place Hit Point": "Random",
-          "Place Order": "Furthest",
+          "Place Hit Point": "Closest",
+          "Place Order": "Closest",
           "Placement Animation": true,
           "Placement Color": "Theme"
         }
@@ -1010,7 +1010,7 @@
         }
       },
       "Performance": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1122,10 +1122,10 @@
         "enabled": false,
         "favourite": false,
         "activation": "Toggle",
-        "key": -1,
+        "key": 19,
         "bind": {
-          "type": "none",
-          "code": -1
+          "type": "keyboard",
+          "code": 19
         },
         "additionalBinds": [],
         "options": {
@@ -1156,10 +1156,10 @@
         "enabled": false,
         "favourite": false,
         "activation": "Toggle",
-        "key": -1,
+        "key": 14,
         "bind": {
-          "type": "none",
-          "code": -1
+          "type": "keyboard",
+          "code": 14
         },
         "additionalBinds": [],
         "options": {
@@ -1177,7 +1177,7 @@
         },
         "additionalBinds": [],
         "options": {
-          "Mode": "Riptide",
+          "Mode": "Dry boost",
           "Boost": 1.5,
           "Delay ticks": 10.0
         }
@@ -1245,8 +1245,8 @@
         },
         "additionalBinds": [],
         "options": {
-          "Mode": "Normal",
-          "Delay": 400.0,
+          "Mode": "Pulse",
+          "Delay": 1064.6801683705646,
           "Max distance": 10.0,
           "Release on interact": true,
           "Render": true,
@@ -1287,7 +1287,7 @@
         }
       },
       "Small Shield": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1323,7 +1323,7 @@
         }
       },
       "Post Processing": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1349,7 +1349,7 @@
         }
       },
       "Binds": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1363,7 +1363,7 @@
         }
       },
       "Cooldowns": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1391,7 +1391,7 @@
         }
       },
       "Inventory": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1401,11 +1401,11 @@
         },
         "additionalBinds": [],
         "options": {
-          "Scale": 1.0
+          "Scale": 1.79591796875
         }
       },
       "Notifications": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1424,7 +1424,7 @@
         }
       },
       "Discord RPC": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1449,9 +1449,9 @@
         },
         "additionalBinds": [],
         "options": {
-          "Speed": 30.0,
+          "Speed": 90.0,
           "Direction": "Right",
-          "Pitch": 0.0,
+          "Pitch": -89.0,
           "Movement fix": true,
           "Show rotation": true
         }
@@ -1511,18 +1511,18 @@
         }
       },
       "Hotbar Replacer": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
-        "key": -1,
+        "key": 49,
         "bind": {
-          "type": "none",
-          "code": -1
+          "type": "keyboard",
+          "code": 49
         },
         "additionalBinds": [],
         "options": {
-          "Auto detect": true,
-          "Delay": 25.0,
+          "Auto detect": false,
+          "Delay": 0.0,
           "Save key": -1.0,
           "Restore key": -1.0,
           "Save layout": "Open",
@@ -1607,7 +1607,7 @@
         }
       },
       "Error Killer": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1667,14 +1667,14 @@
         "enabled": false,
         "favourite": false,
         "activation": "Toggle",
-        "key": -1,
+        "key": 11,
         "bind": {
-          "type": "none",
-          "code": -1
+          "type": "keyboard",
+          "code": 11
         },
         "additionalBinds": [],
         "options": {
-          "Mode": "Grim",
+          "Mode": "Legit",
           "Keep Totem": true,
           "Open inventory": true,
           "Inventory delay": 50.0,
@@ -1885,7 +1885,7 @@
         }
       },
       "Auto Lever": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1902,7 +1902,7 @@
         }
       },
       "No Delay": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1953,7 +1953,7 @@
         "options": {}
       },
       "Coordinates": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2009,7 +2009,7 @@
         }
       },
       "Kill GIF": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2030,7 +2030,7 @@
         }
       },
       "Kill Effect": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2151,7 +2151,7 @@
         "options": {}
       },
       "Market HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2172,7 +2172,7 @@
         }
       },
       "HUD": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2182,40 +2182,92 @@
         },
         "additionalBinds": [],
         "options": {
-          "Watermark": false,
-          "Chat HUD": false,
-          "Hotkeys": false,
-          "Target HUD": false,
-          "Media": false,
-          "Radar": false,
+          "Watermark": true,
+          "Chat HUD": true,
+          "Hotkeys": true,
+          "Target HUD": true,
+          "Media": true,
+          "Radar": true,
           "Hotbar": false,
-          "Potions": false,
-          "Armor": false,
-          "Binds": false,
-          "Cooldowns": false,
+          "Potions": true,
+          "Armor": true,
+          "Binds": true,
+          "Cooldowns": true,
           "Staff": false,
-          "Inventory": false,
-          "Notifications": false,
-          "Coordinates": false,
-          "Market HUD": false
+          "Inventory": true,
+          "Notifications": true,
+          "Coordinates": true,
+          "Market HUD": true
         }
       }
     },
     "selectedBlocks": {
       "Xray": [
         "minecraft:diamond_ore",
-        "minecraft:deepslate_diamond_ore",
-        "minecraft:ancient_debris"
+        "minecraft:ancient_debris",
+        "minecraft:deepslate_diamond_ore"
       ]
     },
     "positions": {
-      "Notifications": {
-        "x": 0.49361563,
-        "y": 0.8957999
+      "Chat HUD": {
+        "x": 0.021407565,
+        "y": 0.96452624
       },
       "Market HUD": {
         "x": 0.29516128,
         "y": 0.37380493
+      },
+      "Binds": {
+        "x": 0.0,
+        "y": 0.4377729
+      },
+      "Coordinates": {
+        "x": 0.27447882,
+        "y": 0.16495782
+      },
+      "Cooldowns": {
+        "x": 0.0,
+        "y": 0.27584973
+      },
+      "Media": {
+        "x": 0.79372746,
+        "y": 0.022860352
+      },
+      "Hotbar": {
+        "x": 0.48917374,
+        "y": 1.0
+      },
+      "Potions": {
+        "x": 0.0,
+        "y": 0.19018388
+      },
+      "Target HUD": {
+        "x": 0.60244983,
+        "y": 0.4846938
+      },
+      "Armor": {
+        "x": 0.6401856,
+        "y": 1.0
+      },
+      "Radar": {
+        "x": 0.96563333,
+        "y": 0.18050756
+      },
+      "Watermark": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "Notifications": {
+        "x": 0.49361563,
+        "y": 0.8957999
+      },
+      "Inventory": {
+        "x": 0.49999994,
+        "y": 0.945748
+      },
+      "Hotkeys": {
+        "x": 0.7234083,
+        "y": 0.35798794
       },
       "Knockback Displacement": {
         "x": 0.5,
@@ -2224,23 +2276,73 @@
     },
     "hudOrder": {},
     "hudPieces": {},
-    "hudColumns": {},
-    "friends": [],
+    "hudColumns": {
+      "Target HUD": [
+        "avatar",
+        "details"
+      ]
+    },
+    "friends": [
+      "st3mpel_",
+      "piotereq_2"
+    ],
     "hotbarLayout": {
       "0": {
         "item": "minecraft:cobweb",
-        "count": 64
+        "count": 49
       },
       "1": {
-        "item": "minecraft:diamond_sword",
+        "item": "minecraft:netherite_sword",
         "count": 1,
+        "customName": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Anarchiczny miecz",
+              "color": "dark_red",
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false,
+              "obfuscated": false
+            }
+          ]
+        },
         "lore": [
           {
             "text": "",
             "extra": [
               {
-                "text": "Dodatkowe obrażenia 5%",
-                "color": "gray",
+                "text": "Spowolnienie I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Otrucie przeciwnika I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Dodatkowe obrażenia 39%",
+                "color": "yellow",
                 "bold": false,
                 "italic": false,
                 "underlined": false,
@@ -2252,8 +2354,16 @@
         ],
         "enchantments": {
           "minecraft:fire_aspect": 2,
-          "minecraft:sharpness": 5,
-          "minecraft:unbreaking": 3
+          "minecraft:looting": 3,
+          "minecraft:mending": 1,
+          "minecraft:sharpness": 6
+        },
+        "customData": {
+          "custom_enchantment_6": 6,
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "4e5b6d21-510f-4be4-a0db-b7a1cee49ad0"
+          },
+          "custom_enchantment_3": 3
         }
       },
       "2": {
@@ -2293,7 +2403,7 @@
       },
       "5": {
         "item": "minecraft:golden_apple",
-        "count": 32
+        "count": 64
       },
       "6": {
         "item": "minecraft:splash_potion",
@@ -2301,34 +2411,92 @@
         "potion": "minecraft:long_turtle_master"
       },
       "7": {
-        "item": "minecraft:diamond_pickaxe",
+        "item": "minecraft:netherite_pickaxe",
         "count": 1,
+        "customName": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Anarchiczny kilof",
+              "color": "dark_red",
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false,
+              "obfuscated": false
+            }
+          ]
+        },
         "enchantments": {
-          "minecraft:efficiency": 5,
-          "minecraft:fortune": 3,
-          "minecraft:unbreaking": 3
+          "minecraft:efficiency": 10,
+          "minecraft:fortune": 5,
+          "minecraft:mending": 1,
+          "minecraft:unbreaking": 5
+        },
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "21e76901-2c36-4b6b-8cf0-7c04d2f8bc23"
+          }
         }
       },
       "8": {
         "item": "minecraft:obsidian",
-        "count": 56
+        "count": 64
       },
       "9": {
         "item": "minecraft:diamond_helmet",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Niepodpalanie I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
-          "minecraft:aqua_affinity": 1,
+          "minecraft:aqua_affinity": 3,
           "minecraft:protection": 4,
           "minecraft:respiration": 3,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_1": 1
         }
       },
       "10": {
         "item": "minecraft:diamond_chestplate",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Regeneracji I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_4": 4
         }
       },
       "11": {
@@ -2348,9 +2516,40 @@
           "minecraft:unbreaking": 3
         }
       },
+      "13": {
+        "item": "minecraft:water_bucket",
+        "count": 1
+      },
       "14": {
-        "item": "minecraft:tuff",
-        "count": 20
+        "item": "minecraft:milk_bucket",
+        "count": 1
+      },
+      "15": {
+        "item": "minecraft:totem_of_undying",
+        "count": 1,
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "2e53f08b-6f95-49cd-9298-8a315862a2d2"
+          }
+        }
+      },
+      "16": {
+        "item": "minecraft:totem_of_undying",
+        "count": 1,
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "2dd15081-04ef-479c-9207-b6af36ef5174"
+          }
+        }
+      },
+      "17": {
+        "item": "minecraft:totem_of_undying",
+        "count": 1,
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "499f4f0c-5f25-4853-9616-bcd37368a09c"
+          }
+        }
       },
       "18": {
         "item": "minecraft:diamond_helmet",
@@ -2365,12 +2564,47 @@
       "19": {
         "item": "minecraft:diamond_boots",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Szybkości I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
           "minecraft:depth_strider": 3,
           "minecraft:feather_falling": 4,
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_5": 5
         }
+      },
+      "20": {
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "21": {
+        "item": "minecraft:cooked_beef",
+        "count": 64
+      },
+      "22": {
+        "item": "minecraft:water_bucket",
+        "count": 1
+      },
+      "23": {
+        "item": "minecraft:milk_bucket",
+        "count": 1
       },
       "24": {
         "item": "minecraft:splash_potion",
@@ -2378,25 +2612,145 @@
         "potion": "minecraft:long_weakness"
       },
       "25": {
-        "item": "minecraft:cobbled_deepslate",
-        "count": 34
+        "item": "minecraft:diamond_hoe",
+        "count": 1,
+        "enchantments": {
+          "minecraft:efficiency": 5,
+          "minecraft:unbreaking": 3
+        }
       },
       "26": {
         "item": "minecraft:white_wool",
         "count": 64
+      },
+      "27": {
+        "item": "minecraft:ender_pearl",
+        "count": 16
+      },
+      "28": {
+        "item": "minecraft:chorus_fruit",
+        "count": 4
+      },
+      "29": {
+        "item": "minecraft:trident",
+        "count": 1,
+        "customName": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Anarchiczny trójząb",
+              "color": "dark_red",
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false,
+              "obfuscated": false
+            }
+          ]
+        },
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Czas przeładowania 10s",
+                "color": "white",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          "",
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Ten ",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "trójząb ",
+                "color": "red",
+                "italic": false
+              },
+              {
+                "text": "posiada szybsze",
+                "color": "gray",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "przeładowanie niż klasyczny!",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
+        "enchantments": {
+          "minecraft:channeling": 1,
+          "minecraft:impaling": 6,
+          "minecraft:loyalty": 4,
+          "minecraft:mending": 1,
+          "minecraft:riptide": 4,
+          "minecraft:unbreaking": 4
+        },
+        "customModelData": {
+          "floats": [
+            1.0
+          ]
+        },
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "988fc1b2-4119-4aae-993c-52e835cdd687"
+          }
+        }
+      },
+      "30": {
+        "item": "minecraft:oak_button",
+        "count": 41
       },
       "31": {
         "item": "minecraft:water_bucket",
         "count": 1
       },
       "32": {
-        "item": "minecraft:cooked_beef",
-        "count": 18
+        "item": "minecraft:enchanted_golden_apple",
+        "count": 6
       },
       "33": {
         "item": "minecraft:potion",
         "count": 1,
         "potion": "minecraft:long_strength"
+      },
+      "34": {
+        "item": "minecraft:diamond_shovel",
+        "count": 1,
+        "enchantments": {
+          "minecraft:efficiency": 5,
+          "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "PublicBukkitValues": {
+            "minecraft:anarchia": "650bbddd-a88b-4291-bf95-135608010970"
+          }
+        }
       },
       "35": {
         "item": "minecraft:oak_planks",
@@ -2405,10 +2759,29 @@
       "36": {
         "item": "minecraft:diamond_boots",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Szybkości I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
           "minecraft:feather_falling": 4,
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_5": 5
         }
       },
       "37": {
@@ -2422,28 +2795,66 @@
       "38": {
         "item": "minecraft:diamond_chestplate",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Regeneracji I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_4": 4
         }
       },
       "39": {
         "item": "minecraft:diamond_helmet",
         "count": 1,
+        "lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Niepodpalanie I",
+                "color": "yellow",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
         "enchantments": {
           "minecraft:aqua_affinity": 1,
           "minecraft:protection": 4,
           "minecraft:respiration": 3,
           "minecraft:unbreaking": 3
+        },
+        "customData": {
+          "custom_enchantment_1": 1
         }
       },
       "40": {
-        "item": "minecraft:oak_button",
-        "count": 64
+        "item": "minecraft:shield",
+        "count": 1
       }
     },
     "session": {
-      "activeProfile": "default",
+      "activeProfile": "dawd",
       "loadBinds": true
     },
     "market": {
@@ -2796,7 +3207,7 @@
                 "enchantments": {},
                 "bannedEnchantsList": [],
                 "maxPrice": 1500.0,
-                "sellPrice": 2050.0,
+                "sellPrice": 1999.0,
                 "requiredCount": 1,
                 "sellCount": 1,
                 "minBuyCount": 1,
@@ -2833,8 +3244,8 @@
                 "enchants": "",
                 "enchantments": {},
                 "bannedEnchantsList": [],
-                "maxPrice": 500.0,
-                "sellPrice": 569.0,
+                "maxPrice": 350.0,
+                "sellPrice": 399.0,
                 "requiredCount": 1,
                 "sellCount": 1,
                 "minBuyCount": 1,
@@ -2969,6 +3380,220 @@
                 "sellEnabled": true,
                 "unitMode": false,
                 "ignoreCustomModelData": false
+              },
+              {
+                "name": "§b§lWata cukrowa",
+                "material": "pink_dye",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fWydarzenia Szkolnego 2026§7!;§8» §7Po użyciu rozpoczyna §dnaprawę§7 jednego;§8» §7z elementów twojej zbroi do §apełnej trwałości§7.",
+                "bannedLore": "",
+                "enchants": "unbreaking 11",
+                "enchantments": {
+                  "unbreaking": 11
+                },
+                "bannedEnchantsList": [],
+                "maxPrice": 1200.0,
+                "sellPrice": 1600.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 1,
+                "ignoreCustomModelData": false
+              },
+              {
+                "name": "§b§lWata cukrowa",
+                "material": "pink_dye",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia cyrkowego 2025§7!;§8» §7Po użyciu rozpoczyna §dnaprawę§7 jednego;§8» §7z elementów twojej zbroi do §apełnej trwałości§7.",
+                "bannedLore": "",
+                "enchants": "unbreaking 11",
+                "enchantments": {
+                  "unbreaking": 11
+                },
+                "bannedEnchantsList": [],
+                "maxPrice": 1200.0,
+                "sellPrice": 1600.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 1,
+                "ignoreCustomModelData": false,
+                "dyeColor": 10511680
+              },
+              {
+                "name": "§5§lBombarda maxima",
+                "material": "fire_charge",
+                "lore": "§8» §7Po wystrzeleniu wybucha w okolicy;§8» §7i niszczy każdy możliwy blok oprócz;§8» §fskały macierzystej§7!",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 7000.0,
+                "sellPrice": 9999.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 1,
+                "ignoreCustomModelData": false
+              },
+              {
+                "name": "§e§lParawan",
+                "material": "feather",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia wakacyjnego 2026§7!;§8» §7Po użyciu tego przedmiotu odrzuca;§8» §7wszystkich przeciwników w okolicy!",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 1200.0,
+                "sellPrice": 1600.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 1,
+                "ignoreCustomModelData": false
+              },
+              {
+                "name": "§6§lPiernik",
+                "material": "cookie",
+                "lore": "§8» §7Jest to przedmiot z:;§8» §feventu świątecznego (2024);§8» §7Po zjedzeniu §epiernika §7otrzmujesz;§8» §7efekt §aszybkości kopania 10§7!",
+                "bannedLore": "",
+                "enchants": "unbreaking 10",
+                "enchantments": {
+                  "unbreaking": 10
+                },
+                "bannedEnchantsList": [],
+                "maxPrice": 1600.0,
+                "sellPrice": 2200.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 346521,
+                "ignoreCustomModelData": false,
+                "dyeColor": 10511680
+              },
+              {
+                "name": "§a§lTurbo-Trap",
+                "material": "egg",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia wakacyjnego 2026§7!;§8» §7Podczas wystrzelenia Turbotrapu;§8» §fbudujesz prostą pułapkę §7w miejscu eksplozji!",
+                "bannedLore": "",
+                "enchants": "smite 10",
+                "enchantments": {
+                  "smite": 10
+                },
+                "bannedEnchantsList": [],
+                "maxPrice": 4000.0,
+                "sellPrice": 4500.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 50,
+                "ignoreCustomModelData": false
+              },
+              {
+                "name": "§3§lBalonik z helem",
+                "material": "player_head",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fDnia Dziecka 2026§7!;§8» §7Po aktywacji unosi się, niszcząc;§8» §7wszystkie bloki znajdujące się nad nim",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 4000.0,
+                "sellPrice": 4600.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 811,
+                "ignoreCustomModelData": false,
+                "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4NTUyMmVlODE1ZDExMDU4N2ZmZmM3NDExM2Y0MTlkOTI5NTk4ZTI0NjNiOGNlOWQzOWNhYTlmYjZmZjVhYiJ9fX0="
+              },
+              {
+                "name": "§3§lBalonik z helem",
+                "material": "player_head",
+                "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fDnia Dziecka 2025§7!;§8» §7Po aktywacji unosi się, niszcząc;§8» §7wszystkie bloki znajdujące się nad nim",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 4000.0,
+                "sellPrice": 4600.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 811,
+                "ignoreCustomModelData": false,
+                "dyeColor": 10511680,
+                "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4NTUyMmVlODE1ZDExMDU4N2ZmZmM3NDExM2Y0MTlkOTI5NTk4ZTI0NjNiOGNlOWQzOWNhYTlmYjZmZjVhYiJ9fX0="
+              },
+              {
+                "name": "§e§lKostka rubika",
+                "material": "player_head",
+                "lore": "§8» §7Kostka rubika była do zdobycia;§8» §7w §f2026 roku §7podczas §adnia dziecka;§8» §7Uderz gracza, aby jego ekwipunek;§8» §7został §fprzemieszany!",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 8000.0,
+                "sellPrice": 11000.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 1,
+                "ignoreCustomModelData": false,
+                "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODUxM2YwZjFkYzA2MzJkYjhmYzFjMjc5MmE2NjI5ZTA5ZDQ3YzdiMTJjNjM4MjRhNzVjOTRiZjRjZDdlODFkYyJ9fX0="
+              },
+              {
+                "name": "§4§lDynamit",
+                "material": "red_candle",
+                "lore": "§8» §7Ten przedmiot umożliwi tobie zniszczenie;§8» §7skały macierzystej! §7Wystarczy kliknąć;§8» §7tylko §cprawy §7przycisk!",
+                "bannedLore": "",
+                "enchants": "",
+                "enchantments": {},
+                "bannedEnchantsList": [],
+                "maxPrice": 1999.0,
+                "sellPrice": 2399.0,
+                "requiredCount": 1,
+                "sellCount": 1,
+                "minBuyCount": 1,
+                "minSellCount": 1,
+                "buyEnabled": true,
+                "sellEnabled": true,
+                "unitMode": false,
+                "customModelData": 523,
+                "ignoreCustomModelData": false
               }
             ]
           }
@@ -2976,5 +3601,5 @@
       }
     }
   },
-  "updated_at": 1796148486210
+  "updated_at": 1796148543443
 }
