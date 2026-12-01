@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1159,7 +1159,7 @@
         }
       },
       "Air Stuck": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 14,
@@ -3607,5 +3607,5 @@
       }
     }
   },
-  "updated_at": 1796154527221
+  "updated_at": 1796154620121
 }
