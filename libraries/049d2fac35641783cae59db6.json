@@ -1241,7 +1241,7 @@
         }
       },
       "Fake Lag": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 27,
@@ -3607,5 +3607,5 @@
       }
     }
   },
-  "updated_at": 1796156464866
+  "updated_at": 1796156679422
 }
