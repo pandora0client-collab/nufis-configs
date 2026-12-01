@@ -6,12 +6,6 @@
       "revision": 1,
       "shared": true,
       "owned": true
-    },
-    "Modern-Combat-Crystal": {
-      "code": "NF-3X5XE4F4",
-      "revision": 1,
-      "shared": true,
-      "owned": true
     }
   },
   "hidden": [
@@ -19,7 +13,9 @@
     "Anarchia-Pro-AutoMarket",
     "NF-DBLYR33K",
     "Default-Nufis-1-0-4",
-    "NF-2A3YWCJU"
+    "NF-2A3YWCJU",
+    "Modern-Combat-Crystal",
+    "NF-3X5XE4F4"
   ],
   "defaultCode": "NF-D2P2KGG6",
   "defaultProfile": {
@@ -2980,5 +2976,5 @@
       }
     }
   },
-  "updated_at": 1796148453060
+  "updated_at": 1796148454722
 }
