@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1487,7 +1487,7 @@
         }
       },
       "Auto Miner": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1922,7 +1922,7 @@
           "Fast XP": true,
           "Fast Crystals": true,
           "Projectiles": false,
-          "All Right Click": true,
+          "All Right Click": false,
           "Right Click Delay": 0.0,
           "Jump": true,
           "Block Break": false,
@@ -2860,7 +2860,7 @@
       }
     },
     "session": {
-      "activeProfile": "dawd",
+      "activeProfile": "awddwa",
       "loadBinds": true
     },
     "market": {
@@ -3607,5 +3607,5 @@
       }
     }
   },
-  "updated_at": 1796154501061
+  "updated_at": 1796154527221
 }
