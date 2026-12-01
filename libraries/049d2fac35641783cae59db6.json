@@ -18,10 +18,15 @@
       "revision": 1,
       "shared": true,
       "owned": true
+    },
+    "Default-Nufis-1-0-4": {
+      "code": "NF-2A3YWCJU",
+      "revision": 1,
+      "shared": true,
+      "owned": true
     }
   },
   "hidden": [
-    "Default-Nufis-1-0-4",
     "Legit-PvP-Movement"
   ],
   "defaultCode": "NF-D2P2KGG6",
@@ -2983,5 +2988,5 @@
       }
     }
   },
-  "updated_at": 1796148445611
+  "updated_at": 1796148448579
 }
