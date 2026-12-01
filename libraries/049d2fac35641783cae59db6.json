@@ -6,10 +6,15 @@
       "revision": 1,
       "shared": true,
       "owned": true
+    },
+    "Anarchia-Pro-AutoMarket": {
+      "code": "NF-DBLYR33K",
+      "revision": 1,
+      "shared": true,
+      "owned": true
     }
   },
   "hidden": [
-    "Anarchia-Pro-AutoMarket",
     "Default-Nufis-1-0-4",
     "Legit-PvP-Movement",
     "Modern-Combat-Crystal"
@@ -2973,5 +2978,5 @@
       }
     }
   },
-  "updated_at": 1796148439162
+  "updated_at": 1796148442402
 }
