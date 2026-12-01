@@ -1,14 +1,10 @@
 {
   "version": 1,
-  "entries": {
-    "dawd": {
-      "code": "NF-GSALY69W",
-      "revision": 1,
-      "shared": true,
-      "owned": true
-    }
-  },
-  "hidden": [],
+  "entries": {},
+  "hidden": [
+    "dawd",
+    "NF-GSALY69W"
+  ],
   "defaultCode": "NF-DQP4AJHC",
   "defaultProfile": {
     "format": "nufis-profile",
@@ -2585,5 +2581,5 @@
       }
     }
   },
-  "updated_at": 1796134656823
+  "updated_at": 1796134670009
 }
