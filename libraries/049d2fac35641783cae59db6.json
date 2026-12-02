@@ -1125,7 +1125,7 @@
         }
       },
       "Freecam": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 19,
@@ -3419,5 +3419,5 @@
       }
     }
   },
-  "updated_at": 1796233534831
+  "updated_at": 1796233833039
 }
