@@ -2269,18 +2269,32 @@
   "hotbarLayout": {
     "0": {
       "item": "minecraft:cobweb",
-      "count": 59
+      "count": 56
     },
     "1": {
-      "item": "minecraft:diamond_sword",
+      "item": "minecraft:netherite_sword",
       "count": 1,
+      "customName": {
+        "text": "",
+        "extra": [
+          {
+            "text": "Anarchiczny miecz",
+            "color": "dark_red",
+            "bold": false,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "obfuscated": false
+          }
+        ]
+      },
       "lore": [
         {
           "text": "",
           "extra": [
             {
-              "text": "Dodatkowe obrażenia 24%",
-              "color": "white",
+              "text": "Dodatkowe obrażenia 30%",
+              "color": "yellow",
               "bold": false,
               "italic": false,
               "underlined": false,
@@ -2292,8 +2306,14 @@
       ],
       "enchantments": {
         "minecraft:fire_aspect": 2,
-        "minecraft:sharpness": 5,
-        "minecraft:unbreaking": 3
+        "minecraft:looting": 3,
+        "minecraft:mending": 1,
+        "minecraft:sharpness": 6
+      },
+      "customData": {
+        "PublicBukkitValues": {
+          "minecraft:anarchia": "5d623d52-18b1-42a2-ac84-c75150e9eb72"
+        }
       }
     },
     "2": {
@@ -2334,12 +2354,12 @@
     },
     "5": {
       "item": "minecraft:golden_apple",
-      "count": 56
+      "count": 55
     },
     "6": {
-      "item": "minecraft:potion",
+      "item": "minecraft:splash_potion",
       "count": 1,
-      "potion": "minecraft:long_strength"
+      "potion": "minecraft:long_weakness"
     },
     "7": {
       "item": "minecraft:diamond_pickaxe",
@@ -2350,7 +2370,7 @@
     },
     "8": {
       "item": "minecraft:obsidian",
-      "count": 41
+      "count": 42
     },
     "9": {
       "item": "minecraft:diamond_helmet",
@@ -2393,8 +2413,8 @@
       "count": 1
     },
     "14": {
-      "item": "minecraft:painting",
-      "count": 2
+      "item": "minecraft:milk_bucket",
+      "count": 1
     },
     "15": {
       "item": "minecraft:totem_of_undying",
@@ -2447,8 +2467,8 @@
       "count": 1
     },
     "21": {
-      "item": "minecraft:cooked_beef",
-      "count": 9
+      "item": "minecraft:shield",
+      "count": 1
     },
     "22": {
       "item": "minecraft:water_bucket",
@@ -2459,9 +2479,9 @@
       "count": 1
     },
     "24": {
-      "item": "minecraft:splash_potion",
+      "item": "minecraft:potion",
       "count": 1,
-      "potion": "minecraft:long_weakness"
+      "potion": "minecraft:long_strength"
     },
     "25": {
       "item": "minecraft:splash_potion",
@@ -2568,11 +2588,11 @@
     },
     "29": {
       "item": "minecraft:ender_pearl",
-      "count": 4
+      "count": 8
     },
     "30": {
-      "item": "minecraft:oak_button",
-      "count": 61
+      "item": "minecraft:cooked_beef",
+      "count": 33
     },
     "31": {
       "item": "minecraft:water_bucket",
@@ -2641,8 +2661,8 @@
       }
     },
     "40": {
-      "item": "minecraft:shield",
-      "count": 1
+      "item": "minecraft:oak_button",
+      "count": 54
     }
   },
   "session": {
