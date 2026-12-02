@@ -1479,7 +1479,7 @@
         }
       },
       "Auto Miner": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2774,5 +2774,5 @@
       }
     }
   },
-  "updated_at": 1796244336410
+  "updated_at": 1796244420720
 }
