@@ -900,7 +900,7 @@
         }
       },
       "Knockback Displacement": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 51,
@@ -3419,5 +3419,5 @@
       }
     }
   },
-  "updated_at": 1796226286576
+  "updated_at": 1796226755689
 }
