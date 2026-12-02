@@ -2269,60 +2269,18 @@
   "hotbarLayout": {
     "0": {
       "item": "minecraft:cobweb",
-      "count": 49
+      "count": 60
     },
     "1": {
-      "item": "minecraft:netherite_sword",
+      "item": "minecraft:diamond_sword",
       "count": 1,
-      "customName": {
-        "text": "",
-        "extra": [
-          {
-            "text": "Anarchiczny miecz",
-            "color": "dark_red",
-            "bold": false,
-            "italic": false,
-            "underlined": false,
-            "strikethrough": false,
-            "obfuscated": false
-          }
-        ]
-      },
       "lore": [
         {
           "text": "",
           "extra": [
             {
-              "text": "Spowolnienie I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        },
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Otrucie przeciwnika I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        },
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Dodatkowe obrażenia 39%",
-              "color": "yellow",
+              "text": "Dodatkowe obrażenia 24%",
+              "color": "white",
               "bold": false,
               "italic": false,
               "underlined": false,
@@ -2334,16 +2292,8 @@
       ],
       "enchantments": {
         "minecraft:fire_aspect": 2,
-        "minecraft:looting": 3,
-        "minecraft:mending": 1,
-        "minecraft:sharpness": 6
-      },
-      "customData": {
-        "custom_enchantment_6": 6,
-        "PublicBukkitValues": {
-          "minecraft:anarchia": "4e5b6d21-510f-4be4-a0db-b7a1cee49ad0"
-        },
-        "custom_enchantment_3": 3
+        "minecraft:sharpness": 5,
+        "minecraft:unbreaking": 3
       }
     },
     "2": {
@@ -2355,7 +2305,7 @@
           "extra": [
             {
               "text": "Dodatkowe obrażenia 0%",
-              "color": "gray",
+              "color": "red",
               "bold": false,
               "italic": false,
               "underlined": false,
@@ -2366,6 +2316,7 @@
         }
       ],
       "enchantments": {
+        "minecraft:bane_of_arthropods": 5,
         "minecraft:knockback": 2
       }
     },
@@ -2383,7 +2334,7 @@
     },
     "5": {
       "item": "minecraft:golden_apple",
-      "count": 64
+      "count": 60
     },
     "6": {
       "item": "minecraft:splash_potion",
@@ -2391,32 +2342,12 @@
       "potion": "minecraft:long_turtle_master"
     },
     "7": {
-      "item": "minecraft:netherite_pickaxe",
+      "item": "minecraft:diamond_pickaxe",
       "count": 1,
-      "customName": {
-        "text": "",
-        "extra": [
-          {
-            "text": "Anarchiczny kilof",
-            "color": "dark_red",
-            "bold": false,
-            "italic": false,
-            "underlined": false,
-            "strikethrough": false,
-            "obfuscated": false
-          }
-        ]
-      },
       "enchantments": {
-        "minecraft:efficiency": 10,
-        "minecraft:fortune": 5,
-        "minecraft:mending": 1,
-        "minecraft:unbreaking": 5
-      },
-      "customData": {
-        "PublicBukkitValues": {
-          "minecraft:anarchia": "21e76901-2c36-4b6b-8cf0-7c04d2f8bc23"
-        }
+        "minecraft:efficiency": 5,
+        "minecraft:fortune": 3,
+        "minecraft:unbreaking": 3
       }
     },
     "8": {
@@ -2426,57 +2357,19 @@
     "9": {
       "item": "minecraft:diamond_helmet",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Niepodpalanie I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
-        "minecraft:aqua_affinity": 3,
+        "minecraft:aqua_affinity": 1,
         "minecraft:protection": 4,
         "minecraft:respiration": 3,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_1": 1
       }
     },
     "10": {
       "item": "minecraft:diamond_chestplate",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Regeneracji I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
         "minecraft:protection": 4,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_4": 4
       }
     },
     "11": {
@@ -2491,6 +2384,7 @@
       "item": "minecraft:diamond_boots",
       "count": 1,
       "enchantments": {
+        "minecraft:depth_strider": 3,
         "minecraft:feather_falling": 4,
         "minecraft:protection": 4,
         "minecraft:unbreaking": 3
@@ -2509,7 +2403,7 @@
       "count": 1,
       "customData": {
         "PublicBukkitValues": {
-          "minecraft:anarchia": "2e53f08b-6f95-49cd-9298-8a315862a2d2"
+          "minecraft:anarchia": "139d192c-70a2-4eb8-a0aa-013be28adff8"
         }
       }
     },
@@ -2518,7 +2412,7 @@
       "count": 1,
       "customData": {
         "PublicBukkitValues": {
-          "minecraft:anarchia": "2dd15081-04ef-479c-9207-b6af36ef5174"
+          "minecraft:anarchia": "a1331cdd-d984-478b-aa8b-6a9592d78812"
         }
       }
     },
@@ -2527,7 +2421,7 @@
       "count": 1,
       "customData": {
         "PublicBukkitValues": {
-          "minecraft:anarchia": "499f4f0c-5f25-4853-9616-bcd37368a09c"
+          "minecraft:anarchia": "b729938e-65d7-4483-8241-8bc22876795d"
         }
       }
     },
@@ -2544,30 +2438,10 @@
     "19": {
       "item": "minecraft:diamond_boots",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Szybkości I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
-        "minecraft:depth_strider": 3,
         "minecraft:feather_falling": 4,
         "minecraft:protection": 4,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_5": 5
       }
     },
     "20": {
@@ -2575,8 +2449,8 @@
       "count": 1
     },
     "21": {
-      "item": "minecraft:cooked_beef",
-      "count": 64
+      "item": "minecraft:oak_button",
+      "count": 22
     },
     "22": {
       "item": "minecraft:water_bucket",
@@ -2587,9 +2461,9 @@
       "count": 1
     },
     "24": {
-      "item": "minecraft:splash_potion",
+      "item": "minecraft:potion",
       "count": 1,
-      "potion": "minecraft:long_weakness"
+      "potion": "minecraft:long_strength"
     },
     "25": {
       "item": "minecraft:diamond_hoe",
@@ -2600,18 +2474,10 @@
       }
     },
     "26": {
-      "item": "minecraft:white_wool",
-      "count": 64
+      "item": "minecraft:oak_planks",
+      "count": 62
     },
     "27": {
-      "item": "minecraft:ender_pearl",
-      "count": 16
-    },
-    "28": {
-      "item": "minecraft:chorus_fruit",
-      "count": 4
-    },
-    "29": {
       "item": "minecraft:trident",
       "count": 1,
       "customName": {
@@ -2687,7 +2553,6 @@
         "minecraft:channeling": 1,
         "minecraft:impaling": 6,
         "minecraft:loyalty": 4,
-        "minecraft:mending": 1,
         "minecraft:riptide": 4,
         "minecraft:unbreaking": 4
       },
@@ -2698,13 +2563,21 @@
       },
       "customData": {
         "PublicBukkitValues": {
-          "minecraft:anarchia": "988fc1b2-4119-4aae-993c-52e835cdd687"
+          "minecraft:anarchia": "80d1b1c5-0365-4b9a-b53c-13e8e0f9fb79"
         }
       }
     },
+    "28": {
+      "item": "minecraft:cooked_beef",
+      "count": 22
+    },
+    "29": {
+      "item": "minecraft:ender_pearl",
+      "count": 4
+    },
     "30": {
-      "item": "minecraft:oak_button",
-      "count": 41
+      "item": "minecraft:diamond",
+      "count": 6
     },
     "31": {
       "item": "minecraft:water_bucket",
@@ -2712,12 +2585,12 @@
     },
     "32": {
       "item": "minecraft:enchanted_golden_apple",
-      "count": 6
+      "count": 5
     },
     "33": {
-      "item": "minecraft:potion",
+      "item": "minecraft:splash_potion",
       "count": 1,
-      "potion": "minecraft:long_strength"
+      "potion": "minecraft:long_weakness"
     },
     "34": {
       "item": "minecraft:diamond_shovel",
@@ -2728,40 +2601,21 @@
       },
       "customData": {
         "PublicBukkitValues": {
-          "minecraft:anarchia": "650bbddd-a88b-4291-bf95-135608010970"
+          "minecraft:anarchia": "457190c4-e4df-4984-866e-a41a22ca2efe"
         }
       }
     },
     "35": {
-      "item": "minecraft:oak_planks",
+      "item": "minecraft:white_wool",
       "count": 64
     },
     "36": {
       "item": "minecraft:diamond_boots",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Szybkości I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
         "minecraft:feather_falling": 4,
         "minecraft:protection": 4,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_5": 5
       }
     },
     "37": {
@@ -2775,57 +2629,19 @@
     "38": {
       "item": "minecraft:diamond_chestplate",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Regeneracji I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
         "minecraft:protection": 4,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_4": 4
       }
     },
     "39": {
       "item": "minecraft:diamond_helmet",
       "count": 1,
-      "lore": [
-        {
-          "text": "",
-          "extra": [
-            {
-              "text": "Niepodpalanie I",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
-        }
-      ],
       "enchantments": {
         "minecraft:aqua_affinity": 1,
         "minecraft:protection": 4,
         "minecraft:respiration": 3,
         "minecraft:unbreaking": 3
-      },
-      "customData": {
-        "custom_enchantment_1": 1
       }
     },
     "40": {
@@ -2834,7 +2650,7 @@
     }
   },
   "session": {
-    "activeProfile": "dawd",
+    "activeProfile": "awddwa",
     "loadBinds": true
   },
   "market": {
