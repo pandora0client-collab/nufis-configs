@@ -2295,7 +2295,7 @@
     "hotbarLayout": {
       "0": {
         "item": "minecraft:cobweb",
-        "count": 60
+        "count": 59
       },
       "1": {
         "item": "minecraft:diamond_sword",
@@ -2360,25 +2360,23 @@
       },
       "5": {
         "item": "minecraft:golden_apple",
-        "count": 60
+        "count": 56
       },
       "6": {
-        "item": "minecraft:splash_potion",
+        "item": "minecraft:potion",
         "count": 1,
-        "potion": "minecraft:long_turtle_master"
+        "potion": "minecraft:long_strength"
       },
       "7": {
         "item": "minecraft:diamond_pickaxe",
         "count": 1,
         "enchantments": {
-          "minecraft:efficiency": 5,
-          "minecraft:fortune": 3,
-          "minecraft:unbreaking": 3
+          "minecraft:efficiency": 4
         }
       },
       "8": {
         "item": "minecraft:obsidian",
-        "count": 64
+        "count": 41
       },
       "9": {
         "item": "minecraft:diamond_helmet",
@@ -2402,6 +2400,7 @@
         "item": "minecraft:diamond_leggings",
         "count": 1,
         "enchantments": {
+          "minecraft:mending": 1,
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
         }
@@ -2410,7 +2409,6 @@
         "item": "minecraft:diamond_boots",
         "count": 1,
         "enchantments": {
-          "minecraft:depth_strider": 3,
           "minecraft:feather_falling": 4,
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
@@ -2421,8 +2419,8 @@
         "count": 1
       },
       "14": {
-        "item": "minecraft:milk_bucket",
-        "count": 1
+        "item": "minecraft:painting",
+        "count": 2
       },
       "15": {
         "item": "minecraft:totem_of_undying",
@@ -2447,7 +2445,7 @@
         "count": 1,
         "customData": {
           "PublicBukkitValues": {
-            "minecraft:anarchia": "b729938e-65d7-4483-8241-8bc22876795d"
+            "minecraft:anarchia": "74a19c5d-0558-4212-ae57-56b027aedb7a"
           }
         }
       },
@@ -2475,8 +2473,8 @@
         "count": 1
       },
       "21": {
-        "item": "minecraft:oak_button",
-        "count": 22
+        "item": "minecraft:cooked_beef",
+        "count": 9
       },
       "22": {
         "item": "minecraft:water_bucket",
@@ -2487,21 +2485,18 @@
         "count": 1
       },
       "24": {
-        "item": "minecraft:potion",
+        "item": "minecraft:splash_potion",
         "count": 1,
-        "potion": "minecraft:long_strength"
+        "potion": "minecraft:long_weakness"
       },
       "25": {
-        "item": "minecraft:diamond_hoe",
+        "item": "minecraft:splash_potion",
         "count": 1,
-        "enchantments": {
-          "minecraft:efficiency": 5,
-          "minecraft:unbreaking": 3
-        }
+        "potion": "minecraft:long_turtle_master"
       },
       "26": {
         "item": "minecraft:oak_planks",
-        "count": 62
+        "count": 64
       },
       "27": {
         "item": "minecraft:trident",
@@ -2594,16 +2589,16 @@
         }
       },
       "28": {
-        "item": "minecraft:cooked_beef",
-        "count": 22
+        "item": "minecraft:chorus_fruit",
+        "count": 3
       },
       "29": {
         "item": "minecraft:ender_pearl",
         "count": 4
       },
       "30": {
-        "item": "minecraft:diamond",
-        "count": 6
+        "item": "minecraft:oak_button",
+        "count": 61
       },
       "31": {
         "item": "minecraft:water_bucket",
@@ -2616,7 +2611,7 @@
       "33": {
         "item": "minecraft:splash_potion",
         "count": 1,
-        "potion": "minecraft:long_weakness"
+        "potion": "minecraft:long_turtle_master"
       },
       "34": {
         "item": "minecraft:diamond_shovel",
@@ -2633,12 +2628,13 @@
       },
       "35": {
         "item": "minecraft:white_wool",
-        "count": 64
+        "count": 61
       },
       "36": {
         "item": "minecraft:diamond_boots",
         "count": 1,
         "enchantments": {
+          "minecraft:depth_strider": 3,
           "minecraft:feather_falling": 4,
           "minecraft:protection": 4,
           "minecraft:unbreaking": 3
@@ -3423,5 +3419,5 @@
       }
     }
   },
-  "updated_at": 1796225714796
+  "updated_at": 1796225756118
 }
