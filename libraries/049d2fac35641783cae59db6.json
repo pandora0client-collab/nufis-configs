@@ -903,10 +903,10 @@
         "enabled": false,
         "favourite": false,
         "activation": "Toggle",
-        "key": -1,
+        "key": 51,
         "bind": {
-          "type": "none",
-          "code": -1
+          "type": "keyboard",
+          "code": 51
         },
         "additionalBinds": [],
         "options": {
@@ -3419,5 +3419,5 @@
       }
     }
   },
-  "updated_at": 1796225756118
+  "updated_at": 1796226286576
 }
