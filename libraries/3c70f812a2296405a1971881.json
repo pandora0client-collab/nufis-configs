@@ -855,7 +855,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1662,7 +1662,7 @@
         }
       },
       "Auto Totem": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 11,
@@ -3432,5 +3432,5 @@
       }
     }
   },
-  "updated_at": 1796245647087
+  "updated_at": 1796245740977
 }
