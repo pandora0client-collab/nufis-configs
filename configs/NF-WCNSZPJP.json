@@ -1,0 +1,2994 @@
+{
+  "format": "nufis-profile",
+  "version": 2,
+  "accent": -5863723,
+  "opacity": 0.84,
+  "theme": "Nufis",
+  "secondary": -6921536,
+  "customPrimary": -65536,
+  "customSecondary": -1,
+  "features": {
+    "Interface": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Auto GUI scale": true,
+        "GUI scale": 1.0,
+        "Auto HUD scale": true,
+        "HUD scale": 1.0
+      }
+    },
+    "Name Protect": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Name": "Nufis",
+        "Friends": true
+      }
+    },
+    "Watermark": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Username": true,
+        "FPS": true,
+        "Server": true,
+        "Ping": true,
+        "Speed": true,
+        "Scale": 1.0
+      }
+    },
+    "Chat HUD": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Corners": 3.0,
+        "Scale": 1.05
+      }
+    },
+    "Hotkeys": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Target HUD": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Follow target": false,
+        "Equipment": true,
+        "Scale": 1.06185302734375
+      }
+    },
+    "Media": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Mini",
+        "Panel width": 232.0,
+        "Linux player": "Auto",
+        "Scale": 1.0
+      }
+    },
+    "Radar": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Range": 48.0,
+        "Scale": 1.0
+      }
+    },
+    "Hotbar": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.456102294921875
+      }
+    },
+    "Potions": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Armor": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "World": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Time": 18000.0,
+        "Weather": "Clear",
+        "Sky": "Sunset",
+        "Fog": 0.25
+      }
+    },
+    "World Particles": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Amount": 32.0,
+        "Radius": 9.0,
+        "Speed": 0.055,
+        "Size": 0.065,
+        "Shape": "Bloom"
+      }
+    },
+    "Soul Particles": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Amount": 45.0,
+        "Size": 2.0,
+        "Texture": "Glow"
+      }
+    },
+    "Item Physics": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Speed": 1.0
+      }
+    },
+    "Footprints": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Lifetime": 3.0,
+        "Spacing": 0.45,
+        "Size": 1.0,
+        "Opacity": 0.65
+      }
+    },
+    "Hit Particles": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Shape": "Star",
+        "Amount": 12.0,
+        "Lifetime": 0.9,
+        "Size": 0.7
+      }
+    },
+    "Totem Particles": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Shape": "Star",
+        "Color": "Theme",
+        "Size": 0.8,
+        "Lifetime": 1.5,
+        "Red": 170.0,
+        "Green": 100.0,
+        "Blue": 255.0
+      }
+    },
+    "Motion Blur": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Strength": 0.55,
+        "Sensitivity": 1.0,
+        "Anti Ghosting": true,
+        "Movement": true,
+        "Rotation": true
+      }
+    },
+    "Inventory Animation": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Slide",
+        "Duration": 0.2,
+        "Distance": 24.0,
+        "Close": true
+      }
+    },
+    "Jump Circles": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Lifetime": 1.4,
+        "Radius": 2.2,
+        "Glow": true
+      }
+    },
+    "Trails": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Ribbon",
+        "Color": "Theme",
+        "Lifetime": 1.2,
+        "Height": 1.8,
+        "Line Width": 2.0,
+        "Glow Contour": true
+      }
+    },
+    "Fullbright": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Brightness": 1.0
+      }
+    },
+    "Block Overlay": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Shader",
+        "Shader Preset": "Default",
+        "Wave Speed": 1.2,
+        "Wave Scale": 1.0,
+        "Glow": 1.0,
+        "Fill": 0.6,
+        "Alpha": 1.0,
+        "Smooth": 0.24
+      }
+    },
+    "Xray": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Selected blocks": "Choose blocks",
+        "Range": 256.0,
+        "Exposed only": false,
+        "Rescan": "Open"
+      }
+    },
+    "Item ESP": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Corners",
+        "Names": true
+      }
+    },
+    "Logout Spots": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Duration": 60.0
+      }
+    },
+    "Trajectories": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Players": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Corners",
+        "Health": true,
+        "Distance": true,
+        "Items": true,
+        "Range": 80.0
+      }
+    },
+    "Nametags": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Equipment": true,
+        "Self": false,
+        "Players": true,
+        "Animals": false,
+        "Mobs": false,
+        "Scale": 1.0,
+        "Health": true,
+        "Background Alpha": 0.5
+      }
+    },
+    "Target ESP": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "BK Ring 2",
+        "Speed": 1.0,
+        "Path Mode": "Double Helix",
+        "Ghost Trail": false,
+        "Trail Length": 3.0,
+        "Rotation Speed": 8.0,
+        "Radius": 0.82,
+        "Head Size": 0.095,
+        "Trail Size": 0.055,
+        "Color": "Theme",
+        "BK Source": "Crosshair",
+        "BK Players": true,
+        "BK Mobs": true,
+        "BK Size": 0.5,
+        "BK Thickness": 1.0,
+        "BK Color": "Theme",
+        "BK Primary": "#1464FF",
+        "BK Damage tint": true,
+        "BK Rainbow": false,
+        "BK Through walls": true
+      }
+    },
+    "Chams": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Shader": "Default",
+        "Opacity": 1.0,
+        "Self": true,
+        "Players": true,
+        "Mobs": false,
+        "Animals": false,
+        "Through Walls": false,
+        "Wave Speed": 1.2,
+        "Wave Scale": 1.0,
+        "Glow": 1.0,
+        "Fill": 0.6
+      }
+    },
+    "Hit Color": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Arrows": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Radius": 80.0
+      }
+    },
+    "Hands": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale": 1.0
+      }
+    },
+    "BK Hands Shader": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Solid",
+        "Colors": "Theme",
+        "Primary": "#B59AEF",
+        "Secondary": "#668DFF",
+        "Solid opacity": 1.0,
+        "Speed": 1.0,
+        "Glass hide hand": false,
+        "Flame color": "Item",
+        "Flame radius": 15.0,
+        "Flame strength": 1.18,
+        "Flame speed": 1.1,
+        "Flame trail": 1.16,
+        "Flame height": 28.0,
+        "Flame fill": false
+      }
+    },
+    "Auto Dripstone": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 15,
+      "bind": {
+        "type": "keyboard",
+        "code": 15
+      },
+      "additionalBinds": [],
+      "options": {
+        "Fast place": true,
+        "Place delay": 0.0
+      }
+    },
+    "Swing Animation": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "BK Block Hit",
+        "Speed": 2.0,
+        "Only Aura": false
+      }
+    },
+    "No Render": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Lava fog": true,
+        "Water fog": true,
+        "Fire overlay": true,
+        "Inside blocks": true,
+        "Powder snow": true,
+        "Portal": true,
+        "Nausea": true,
+        "Darkness": true,
+        "Equipment overlay": true,
+        "Lava particles": true,
+        "Smoke particles": false,
+        "Block particles": true,
+        "Weather": false,
+        "Vignette": false,
+        "Spyglass overlay": false
+      }
+    },
+    "Removals": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Hurt camera": true,
+        "Fire overlay": true,
+        "Totem animation": false,
+        "View bobbing": false,
+        "Darkness": true
+      }
+    },
+    "Inspect": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Speed": 1.0
+      }
+    },
+    "Cosmetics": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "MELEE": "None",
+        "Knife Anim": "Default",
+        "Dark Star Variant": "Devil",
+        "BACKPACK": "None",
+        "WINGS": "None",
+        "CHARACTER": "None"
+      }
+    },
+    "Horse Statistics": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Crosshair": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Length": 4.0,
+        "Width": 1.0,
+        "Gap": 3.0,
+        "Dynamic": true,
+        "Dot": true,
+        "Hit Marker": true
+      }
+    },
+    "Tracers": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Origin": "Bottom",
+        "Range": 64.0,
+        "Width": 1.0,
+        "Opacity": 0.55
+      }
+    },
+    "China Hat": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Self": true,
+        "Players": false,
+        "Radius": 0.7,
+        "Height": 0.35,
+        "Fill": 0.18,
+        "Color": "Accent"
+      }
+    },
+    "Damage Numbers": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Duration": 1.1,
+        "Size": 11.0
+      }
+    },
+    "Hit Rings": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Duration": 0.65,
+        "Radius": 0.7
+      }
+    },
+    "Aura": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 21,
+      "bind": {
+        "type": "keyboard",
+        "code": 21
+      },
+      "additionalBinds": [],
+      "options": {
+        "Range": 3.0,
+        "Pre distance": 10.346971261282846,
+        "Rotation": "Ana",
+        "Players": true,
+        "Mobs": true,
+        "Animals": true,
+        "Cancel sprint": true,
+        "Perfect hits": false,
+        "Smart hits": true,
+        "Only criticals": false,
+        "Smart criticals": true,
+        "Raytrace": false,
+        "Yaw speed": 180.0,
+        "Pitch speed": 90.0,
+        "Priority": "Distance",
+        "Target mode": "Single",
+        "FOV": 180.0,
+        "Through walls": true,
+        "Walls range": 2.998392760366245,
+        "Shield breaker": true,
+        "Cancel when eat": true,
+        "Snap mode": "360",
+        "Snap FOV": 50.0,
+        "Only weapon": false
+      }
+    },
+    "Knockback Displacement": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Knockback Direction": "Dynamic",
+        "Only Sprint Knockback": false,
+        "Direction Angle": 0.0,
+        "Change Angle Key": -1.0,
+        "Angle Step": 90.0,
+        "Hide Camera Rotation": false,
+        "Indicator": true,
+        "Scale": 1.0
+      }
+    },
+    "Trap": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 25,
+      "bind": {
+        "type": "keyboard",
+        "code": 25
+      },
+      "additionalBinds": [],
+      "options": {
+        "Selected blocks": "Choose blocks",
+        "Range": 4.5,
+        "Targets": "Players",
+        "Mode": "Full",
+        "Delay ticks": 0.0,
+        "Roof priority": true,
+        "Rotate": "Default",
+        "Rotation": "Grim",
+        "Max yaw speed": 180.0,
+        "Max pitch speed": 90.0,
+        "Place Mode": "Normal",
+        "Silent Swap": true,
+        "Preferred hand": "Main",
+        "Swing": true,
+        "Raycast": true,
+        "Through Walls": true,
+        "Auto Swap Back": true,
+        "Blocks Per Tick": 1.0,
+        "Render": true,
+        "Obsidian": true,
+        "Ender Chest": true,
+        "Crying Obsidian": true,
+        "Cobblestone": true,
+        "Mossy Cobblestone": true,
+        "Stone": true,
+        "Smooth Stone": true,
+        "Andesite": true,
+        "Diorite": true,
+        "Granite": true,
+        "Tuff": true,
+        "Calcite": true,
+        "Deepslate": true,
+        "Cobbled Deepslate": true,
+        "Blackstone": true,
+        "Place Hit Point": "Closest",
+        "Place Order": "Closest",
+        "Placement Animation": true,
+        "Placement Color": "Theme"
+      }
+    },
+    "Auto Web": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Full",
+        "Range": 4.5,
+        "Targets": "Players",
+        "Delay ticks": 0.0,
+        "Blocks Per Tick": 2.0,
+        "Through Walls": true,
+        "Rotate": "Default",
+        "Place Mode": "Normal",
+        "Raycast": false,
+        "Silent Swap": true,
+        "Swing": true
+      }
+    },
+    "Scaffold": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Selected blocks": "Choose blocks",
+        "Delay ticks": 0.0,
+        "Rotation": "Default",
+        "SafeWalk": true,
+        "Tower": true,
+        "Sprint": true,
+        "Swing": true
+      }
+    },
+    "Performance": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Preset": "Laptop"
+      }
+    },
+    "Backtrack": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 29,
+      "bind": {
+        "type": "keyboard",
+        "code": 29
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Distance",
+        "Release Window": 276.85306711735205,
+        "Reach": 3.0,
+        "Max Range": 10.0,
+        "Delay": 4146.782086357093,
+        "Fill Alpha": 40.0
+      }
+    },
+    "MoveFix": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Focus"
+      }
+    },
+    "AntiWeb": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Grim",
+        "Y Motion": 0.32,
+        "XZ Motion": 0.19175
+      }
+    },
+    "Speed": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Grim",
+        "Speed": 1.5
+      }
+    },
+    "Sprint": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Legit"
+      }
+    },
+    "Freecam": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 19,
+      "bind": {
+        "type": "keyboard",
+        "code": 19
+      },
+      "additionalBinds": [],
+      "options": {
+        "Speed": 1.0,
+        "Toggle on damage": true,
+        "Rotation": false,
+        "Interact": false,
+        "Clear water": true
+      }
+    },
+    "Freelock": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Hold",
+      "key": 226,
+      "bind": {
+        "type": "keyboard",
+        "code": 226
+      },
+      "additionalBinds": [],
+      "options": {
+        "Third Person": true,
+        "Through walls": true,
+        "Camera distance": 4.0
+      }
+    },
+    "Air Stuck": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 14,
+      "bind": {
+        "type": "keyboard",
+        "code": 14
+      },
+      "additionalBinds": [],
+      "options": {
+        "Limit ticks": 0.0
+      }
+    },
+    "Trident Fly": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Dry boost",
+        "Boost": 1.5,
+        "Delay ticks": 10.0
+      }
+    },
+    "SpearLunge": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Auto",
+        "Silent Swap": false,
+        "Packets": 1.0
+      }
+    },
+    "WindHop": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Auto",
+        "Auto Jump": false,
+        "Silent Swap": false
+      }
+    },
+    "Fake Player": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 12,
+      "bind": {
+        "type": "keyboard",
+        "code": 12
+      },
+      "additionalBinds": [],
+      "options": {
+        "Name": "NufisBot",
+        "Copy Inventory": false,
+        "Helmet": true,
+        "Chestplate": true,
+        "Leggings": true,
+        "Boots": true,
+        "Armor Type": "Netherite"
+      }
+    },
+    "Fake Lag": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 27,
+      "bind": {
+        "type": "keyboard",
+        "code": 27
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Pulse",
+        "Delay": 400.0,
+        "Max distance": 10.0,
+        "Release on interact": true,
+        "Render": true,
+        "Fill alpha": 140.0
+      }
+    },
+    "Rotation View": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "View Model": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Main X": 0.0,
+        "Main Y": 0.0,
+        "Main Z": 0.0,
+        "Main Scale": 1.0,
+        "Offhand X": 0.0,
+        "Offhand Y": 0.0,
+        "Offhand Z": 0.0,
+        "Offhand Scale": 1.0
+      }
+    },
+    "Small Shield": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 0.7,
+        "Y": -0.15,
+        "X": 0.0,
+        "Z": 0.0,
+        "Offhand Only": false,
+        "When Blocking": true
+      }
+    },
+    "Liquid Fog": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Theme colors": true,
+        "Fallout": 0.03,
+        "Density": 0.75,
+        "HSV Mode": false
+      }
+    },
+    "Post Processing": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Liquid Glass": true,
+        "Glass Opacity": 100.0,
+        "Glass Refraction": 18.0,
+        "Glass Chromatic": 0.0,
+        "Glass Saturation": 78.0,
+        "Glass Highlight": 22.0,
+        "Blur": "Double Kawase",
+        "Kawase Passes": 6.0,
+        "Kawase Offset": 1.65,
+        "Gaussian Radius": 12.0,
+        "Tint": 45.0,
+        "Shadow": false,
+        "Shadow Radius": 28.0
+      }
+    },
+    "Binds": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Cooldowns": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Staff": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Inventory": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.79591796875
+      }
+    },
+    "Notifications": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Compact",
+        "Direction": "Down",
+        "Progress": true,
+        "Glow": true,
+        "Max": 4.0,
+        "Scale": 0.95974609375
+      }
+    },
+    "Discord RPC": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Show Server": true,
+        "Show Username": false
+      }
+    },
+    "Spinbot": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Speed": 90.0,
+        "Direction": "Right",
+        "Pitch": -89.0,
+        "Movement fix": true,
+        "Show rotation": true
+      }
+    },
+    "Lyrics": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "World",
+        "Angle": -12.0,
+        "Scale": 1.0,
+        "Distance": 4.0,
+        "Height": 2.0,
+        "Lifetime": 3.0,
+        "Spacing": 1.5,
+        "X": 65.0,
+        "Y": 40.0,
+        "Time offset": 0.0,
+        "Context lines": false
+      }
+    },
+    "Auto Miner": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Horizontal distance": 4.0,
+        "Vertical distance": 5.0,
+        "Render": true
+      }
+    },
+    "Auto Rynek": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Open market": "Open"
+      }
+    },
+    "Hotbar Replacer": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 49,
+      "bind": {
+        "type": "keyboard",
+        "code": 49
+      },
+      "additionalBinds": [],
+      "options": {
+        "Auto detect": false,
+        "Delay": 0.0,
+        "Save key": -1.0,
+        "Restore key": -1.0,
+        "Save layout": "Open",
+        "Restore layout": "Open"
+      }
+    },
+    "Nufis Emotes": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 5,
+      "bind": {
+        "type": "keyboard",
+        "code": 5
+      },
+      "additionalBinds": [],
+      "options": {
+        "Duration": 10.0,
+        "Third Person": true
+      }
+    },
+    "Aim Assist": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Distance": 6.0,
+        "FOV": 360.0,
+        "Speed": 4.0,
+        "Smoothness": 6.0,
+        "Aim Height": 0.85,
+        "Priority": "Distance",
+        "Only Weapon": false,
+        "Only Players": false,
+        "Invisible": false,
+        "Only Armored": false,
+        "Only Yaw": false,
+        "Multipoint": true,
+        "Wall Check": false,
+        "Micro Movements": true,
+        "Disable On World": false
+      }
+    },
+    "Anti Bot": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "UUID Check": "Auto"
+      }
+    },
+    "Auto Anchor": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Range": 4.5,
+        "Charges": 1.0,
+        "Click Delay": 0.0,
+        "Auto Place": true,
+        "Auto Explode": true,
+        "Rotate": true,
+        "Switch Back": true
+      }
+    },
+    "Error Killer": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Delay": 0.0,
+        "Rotate": true
+      }
+    },
+    "Auto Crystal": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Auto Place": true,
+        "Place Delay": 0.0,
+        "Attack Delay": 0.0,
+        "Attack Range": 3.0,
+        "Rotate": true,
+        "Auto Break": true
+      }
+    },
+    "AutoSwap": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Double",
+        "First Item": "Totem",
+        "Second Item": "Shield",
+        "Wheel 1": "Totem",
+        "Wheel 2": "Head",
+        "Wheel 3": "GApple",
+        "Auto Damage": false,
+        "Target Low HP": true,
+        "Target No Sword": false,
+        "HP Threshold": 10.0
+      }
+    },
+    "Auto Totem": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 11,
+      "bind": {
+        "type": "keyboard",
+        "code": 11
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Legit",
+        "Keep Totem": true,
+        "Open inventory": true,
+        "Inventory delay": 50.0,
+        "Stop Movement": true,
+        "Auto Refill": true,
+        "Refill Slot": 9.0,
+        "Grim Rotation": false,
+        "Pitch": 89.0,
+        "Health": true,
+        "Health Limit": 6.0,
+        "Absorption": true,
+        "Crystal": true,
+        "Crystal Distance": 5.0,
+        "Crystal Height": 3.0,
+        "Anchor": true,
+        "Anchor Distance": 5.0,
+        "Fall": true,
+        "Fall Height": 12.0,
+        "Elytra": true,
+        "Elytra Health": 10.0,
+        "TNT": false,
+        "TNT Distance": 5.0,
+        "Return Item": true,
+        "Return Delay": 500.0
+      }
+    },
+    "Bow Punch": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Pitch": -68.0,
+        "Rotation Mode": "Grim",
+        "Rotation Speed": 200.0,
+        "Charge Ticks": 3.0,
+        "Auto Jump": true,
+        "Auto Sprint": true,
+        "Auto Disable": false
+      }
+    },
+    "Criticals": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "Packet",
+        "Only Aura": false
+      }
+    },
+    "Elytra Target": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Aim Mode": "Silent",
+        "Priority": "Distance",
+        "Range": 60.0,
+        "Prediction": 3.0,
+        "Altitude Offset": 1.4,
+        "Attack Range": 3.0,
+        "Max Yaw": 180.0,
+        "Max Pitch": 90.0,
+        "Auto Rocket": true,
+        "Min Speed": 1.2,
+        "Rocket Delay": 800.0,
+        "Follow Distance": 12.0,
+        "Auto Attack": true,
+        "Smart Criticals": true,
+        "Mace Smash": true,
+        "Safe Terrain": true,
+        "Save Mode": true,
+        "Min HP": 6.0
+      }
+    },
+    "Hit Box": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Expand XZ": 0.35,
+        "Expand Y": 0.1,
+        "Render": true
+      }
+    },
+    "Hit Sound": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Sound": "Metallic",
+        "Volume": 1.0,
+        "Pitch": 1.0
+      }
+    },
+    "Mace Swap": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Smart Criticals": true
+      }
+    },
+    "No Friend Damage": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "No Interact": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Reach": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Entity Reach": 4.0,
+        "Block Reach": false,
+        "Block Range": 5.0
+      }
+    },
+    "TargetPearl": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Silent Swap": false
+      }
+    },
+    "Velocity": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "NewGrim"
+      }
+    },
+    "Auto Lever": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Range": 4.5,
+        "Cooldown": 0.0,
+        "Buttons": true,
+        "Hand": "Both"
+      }
+    },
+    "No Delay": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Block Place": true,
+        "Fast XP": true,
+        "Fast Crystals": true,
+        "Projectiles": false,
+        "All Right Click": false,
+        "Right Click Delay": 0.0,
+        "Jump": true,
+        "Block Break": false,
+        "Attack Miss": false
+      }
+    },
+    "No Push": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Entities": true,
+        "Fluids": true,
+        "Blocks": true,
+        "Pistons": false
+      }
+    },
+    "Middle Click Friend": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Coordinates": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.0
+      }
+    },
+    "Storage ESP": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Range": 24.0,
+        "Names": true,
+        "Alpha": 24.0,
+        "Max Labels": 24.0,
+        "Colors": "Theme",
+        "Chests": true,
+        "Ender Chests": true,
+        "Spawners": true,
+        "Shulkers": true,
+        "Furnaces": true,
+        "Barrels": true,
+        "Enchanting Tables": true,
+        "Pistons": true,
+        "Hoppers": false
+      }
+    },
+    "Cape": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Physics": true,
+        "Motion": 0.85
+      }
+    },
+    "Kill GIF": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Mode": "World",
+        "Duration": 3.0,
+        "World Size": 2.0,
+        "World Height": 1.1,
+        "Through walls": false,
+        "Size": 150.0,
+        "X": 50.0,
+        "Y": 70.0
+      }
+    },
+    "Kill Effect": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Particles": 24.0
+      }
+    },
+    "Breadcrumbs": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Style": "Line",
+        "Max Points": 160.0,
+        "Width": 1.4,
+        "Fade": true
+      }
+    },
+    "Pearl Tracker": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Landing Ring": true,
+        "Owner Label": true,
+        "Trail": true
+      }
+    },
+    "Wet World": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Quality": "Ultra",
+        "Reflection Strength": 0.75,
+        "Wet Darkening": 0.3,
+        "Ripples": true,
+        "Ripple Speed": 1.0,
+        "Rain Only": false
+      }
+    },
+    "Skin Changer": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Username": "Notch",
+        "Model": "Player",
+        "Elytra Model": "Bombardiro Crocodilo"
+      }
+    },
+    "Streamer Mode": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": 65,
+      "bind": {
+        "type": "keyboard",
+        "code": 65
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Self Destruct": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Placement Guard": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {}
+    },
+    "Market HUD": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Scale": 1.4098398061899038,
+        "Bought": true,
+        "Sold": true,
+        "Listed": true,
+        "Profit": true,
+        "Wallet": true,
+        "Status": true,
+        "History Limit": 3.0
+      }
+    },
+    "HUD": {
+      "enabled": false,
+      "favourite": false,
+      "activation": "Toggle",
+      "key": -1,
+      "bind": {
+        "type": "none",
+        "code": -1
+      },
+      "additionalBinds": [],
+      "options": {
+        "Watermark": false,
+        "Chat HUD": false,
+        "Hotkeys": false,
+        "Target HUD": false,
+        "Media": false,
+        "Radar": false,
+        "Hotbar": false,
+        "Potions": false,
+        "Armor": false,
+        "Binds": false,
+        "Cooldowns": false,
+        "Staff": false,
+        "Inventory": false,
+        "Notifications": false,
+        "Coordinates": false,
+        "Market HUD": false
+      }
+    }
+  },
+  "selectedBlocks": {
+    "Xray": [
+      "minecraft:diamond_ore",
+      "minecraft:ancient_debris",
+      "minecraft:deepslate_diamond_ore"
+    ]
+  },
+  "positions": {
+    "Chat HUD": {
+      "x": 0.021407565,
+      "y": 0.96452624
+    },
+    "Market HUD": {
+      "x": 0.29516128,
+      "y": 0.37380493
+    },
+    "Binds": {
+      "x": 0.0,
+      "y": 0.4377729
+    },
+    "Coordinates": {
+      "x": 0.27447882,
+      "y": 0.16495782
+    },
+    "Cooldowns": {
+      "x": 0.0,
+      "y": 0.27584973
+    },
+    "Media": {
+      "x": 0.79372746,
+      "y": 0.022860352
+    },
+    "Hotbar": {
+      "x": 0.48917374,
+      "y": 1.0
+    },
+    "Potions": {
+      "x": 0.0,
+      "y": 0.19018388
+    },
+    "Target HUD": {
+      "x": 0.60244983,
+      "y": 0.4846938
+    },
+    "Armor": {
+      "x": 0.6401856,
+      "y": 1.0
+    },
+    "Radar": {
+      "x": 0.96563333,
+      "y": 0.18050756
+    },
+    "Watermark": {
+      "x": 0.5,
+      "y": 0.0
+    },
+    "Notifications": {
+      "x": 0.49361563,
+      "y": 0.8957999
+    },
+    "Inventory": {
+      "x": 0.49999994,
+      "y": 0.945748
+    },
+    "Hotkeys": {
+      "x": 0.7234083,
+      "y": 0.35798794
+    },
+    "Knockback Displacement": {
+      "x": 0.5,
+      "y": 0.02
+    }
+  },
+  "hudOrder": {},
+  "hudPieces": {},
+  "hudColumns": {
+    "Target HUD": [
+      "avatar",
+      "details"
+    ]
+  },
+  "friends": [
+    "st3mpel_",
+    "piotereq_2"
+  ],
+  "session": {
+    "activeProfile": "default",
+    "loadBinds": true
+  },
+  "market": {
+    "active": "default",
+    "profiles": {
+      "default": {
+        "settings": {
+          "modules.settings.auto_market.scan_key": 16,
+          "modules.settings.auto_market.refresh_rate": {
+            "value": 10.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.confirm_delay": {
+            "value": 0.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.restart_delay": {
+            "value": 0.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.aggressive_mode": true,
+          "modules.settings.auto_market.unit_mode_global": "Unit",
+          "modules.settings.auto_market.auto_jump": true,
+          "modules.settings.auto_market.auto_repair": true,
+          "modules.settings.auto_market.auto_sell": false,
+          "modules.settings.auto_market.sell_interval": {
+            "value": 1.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.sell_tax": {
+            "value": 2.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.show_history": true,
+          "modules.settings.auto_market.webhook_screenshot": true,
+          "modules.settings.auto_market.account_type": "modules.settings.auto_market.account_type.non_premium",
+          "modules.settings.auto_market.login_command": "/login {password}",
+          "modules.settings.auto_market.sell_command": "/wystaw {quantity} {price}",
+          "modules.settings.auto_market.market_command": "/ah",
+          "modules.settings.auto_market.custom_title": "",
+          "modules.settings.auto_market.ignore_market_title": false,
+          "modules.settings.auto_market.rapy_mode": false,
+          "modules.settings.auto_market.minestar_mode": false,
+          "modules.settings.auto_market.minestar_next_slot": {
+            "value": 53.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.minestar_prev_slot": {
+            "value": 52.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.confirm_slot": {
+            "value": 11.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.sorting_slot": {
+            "value": 53.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.refresh_slot": {
+            "value": 0.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.next_page_slot": {
+            "value": 53.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.sorting_keyword": "najnowsz",
+          "modules.settings.auto_market.confirm_item_name": "",
+          "modules.settings.auto_market.lore_regex": "(?i).*(?:Koszt|Cena|Price).*?(?:\\$\\s*)?([\\d\\s.,]+(?:mld|[kmbt])?)\\s*\\$?.*",
+          "modules.settings.auto_market.lore_seller_regex": "",
+          "modules.settings.auto_market.auto_reconnect": true,
+          "modules.settings.auto_market.reconnect_delay": {
+            "value": 5.0,
+            "multiplier": 1
+          },
+          "modules.settings.auto_market.highlight_mode": "Border",
+          "modules.settings.auto_market.cheap_color": -863961344,
+          "modules.settings.auto_market.expensive_color": -922812416,
+          "modules.settings.auto_market.item_registry": [
+            {
+              "maxPrice": 900.0,
+              "material": "red_dye",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4§lDodatkowe serce",
+              "sellPrice": 1199.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 8500.0,
+              "material": "tripwire_hook",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§5Klucz do epickiej skrzynki!",
+              "lore": "§8» §7Klucz ten służy do otworzenia skrzynki,;§8» §7która znajduje się na §f/spawn",
+              "sellPrice": 9999.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 2,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 700.0,
+              "material": "tripwire_hook",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§aKlucz do rzadkiej skrzynki!",
+              "lore": "§8» §7Klucz ten służy do otworzenia skrzynki,;§8» §7która znajduje się na §f/spawn",
+              "sellPrice": 999.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 250.0,
+              "material": "potion",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Potion of Strength",
+              "sellPrice": 360.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": "",
+              "potionEffects": [
+                {
+                  "duration": 9600,
+                  "amplifier": 0,
+                  "effectId": "strength"
+                }
+              ]
+            },
+            {
+              "maxPrice": 11000.0,
+              "material": "netherite_helmet",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczny hełm",
+              "sellPrice": 13500.0,
+              "enchants": "unbreaking 5, protection 5",
+              "enchantments": {
+                "unbreaking": 5,
+                "protection": 5
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 0,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 7500.0,
+              "material": "netherite_chestplate",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczna klata",
+              "sellPrice": 8499.0,
+              "enchants": "unbreaking 5, protection 5",
+              "enchantments": {
+                "unbreaking": 5,
+                "protection": 5
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 0,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 6999.0,
+              "material": "netherite_leggings",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczne spodnie",
+              "sellPrice": 8399.0,
+              "enchants": "unbreaking 5, protection 5",
+              "enchantments": {
+                "unbreaking": 5,
+                "protection": 5
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 0,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 7000.0,
+              "material": "netherite_boots",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczne buty",
+              "sellPrice": 8999.0,
+              "enchants": "unbreaking 5, protection 5",
+              "enchantments": {
+                "unbreaking": 5,
+                "protection": 5
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 0,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 90000.0,
+              "material": "elytra",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Elytra",
+              "sellPrice": 239999.0,
+              "enchants": "unbreaking 3, mending 1",
+              "enchantments": {
+                "unbreaking": 3,
+                "mending": 1
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 41500.0,
+              "material": "netherite_helmet",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczny hełm II",
+              "sellPrice": 43999.0,
+              "enchants": "unbreaking 6, protection 6",
+              "enchantments": {
+                "unbreaking": 6,
+                "protection": 6
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 20000.0,
+              "material": "netherite_chestplate",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczna klata II",
+              "lore": "§7Wydłużenie czasu mikstur §f10%;§7Odporność od upadku §f10%;§7Odporność na wybuchy §f5%",
+              "sellPrice": 22999.0,
+              "enchants": "unbreaking 6, protection 6",
+              "enchantments": {
+                "unbreaking": 6,
+                "protection": 6
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 19000.0,
+              "material": "netherite_leggings",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczne spodnie II",
+              "sellPrice": 21999.0,
+              "enchants": "unbreaking 6, protection 6",
+              "enchantments": {
+                "unbreaking": 6,
+                "protection": 6
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1500.0,
+              "material": "totem_of_undying",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Totem of Undying",
+              "sellPrice": 1999.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 500.0,
+              "material": "blue_dye",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§3§lZaczarowanie przedmiotu",
+              "lore": "§8» §7bonusowe §cobrażenia.",
+              "sellPrice": 649.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 350.0,
+              "material": "chorus_fruit",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Chorus Fruit",
+              "sellPrice": 399.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 900.0,
+              "material": "ender_pearl",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Ender Pearl",
+              "sellPrice": 1119.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 850.0,
+              "material": "enchanted_golden_apple",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Enchanted Golden Apple",
+              "sellPrice": 999.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 800.0,
+              "material": "enchanted_golden_apple",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§c§lWampirze jabłko",
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fWydarzenia Halloweenowego 2026§7!;§8» §7Po zjedzeniu otrzymujesz na;§8» §7krótki czas §csiłę II§7!",
+              "sellPrice": 1199.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 5324,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1600.0,
+              "material": "trident",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "Trident",
+              "lore": "§fCzas przeładowania 12s",
+              "sellPrice": 2899.0,
+              "enchants": "unbreaking 3, riptide 3",
+              "enchantments": {
+                "unbreaking": 3,
+                "riptide": 3
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 4500.0,
+              "material": "trident",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczny trójząb",
+              "lore": "§fCzas przeładowania 10s;§7Ten §ctrójząb §7posiada szybsze;§7przeładowanie niż klasyczny!",
+              "sellPrice": 6499.0,
+              "enchants": "riptide 4, loyalty 4, channeling 1, impaling 6, unbreaking 4",
+              "enchantments": {
+                "impaling": 6,
+                "channeling": 1,
+                "loyalty": 4,
+                "unbreaking": 4,
+                "riptide": 4
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 25000.0,
+              "material": "netherite_pickaxe",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4Anarchiczny kilof",
+              "sellPrice": 28999.0,
+              "enchants": "unbreaking 5, fortune 5, efficiency 10",
+              "enchantments": {
+                "efficiency": 10,
+                "fortune": 5,
+                "unbreaking": 5
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1200.0,
+              "material": "pink_dye",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§b§lWata cukrowa",
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fWydarzenia Szkolnego 2026§7!;§8» §7Po użyciu rozpoczyna §dnaprawę§7 jednego;§8» §7z elementów twojej zbroi do §apełnej trwałości§7.",
+              "sellPrice": 1600.0,
+              "enchants": "unbreaking 11",
+              "enchantments": {
+                "unbreaking": 11
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1200.0,
+              "material": "pink_dye",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§b§lWata cukrowa",
+              "dyeColor": 10511680,
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia cyrkowego 2025§7!;§8» §7Po użyciu rozpoczyna §dnaprawę§7 jednego;§8» §7z elementów twojej zbroi do §apełnej trwałości§7.",
+              "sellPrice": 1600.0,
+              "enchants": "unbreaking 11",
+              "enchantments": {
+                "unbreaking": 11
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 7000.0,
+              "material": "fire_charge",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§5§lBombarda maxima",
+              "lore": "§8» §7Po wystrzeleniu wybucha w okolicy;§8» §7i niszczy każdy możliwy blok oprócz;§8» §fskały macierzystej§7!",
+              "sellPrice": 9999.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1200.0,
+              "material": "feather",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§e§lParawan",
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia wakacyjnego 2026§7!;§8» §7Po użyciu tego przedmiotu odrzuca;§8» §7wszystkich przeciwników w okolicy!",
+              "sellPrice": 1600.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1600.0,
+              "material": "cookie",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§6§lPiernik",
+              "dyeColor": 10511680,
+              "lore": "§8» §7Jest to przedmiot z:;§8» §feventu świątecznego (2024);§8» §7Po zjedzeniu §epiernika §7otrzmujesz;§8» §7efekt §aszybkości kopania 10§7!",
+              "sellPrice": 2200.0,
+              "enchants": "unbreaking 10",
+              "enchantments": {
+                "unbreaking": 10
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 346521,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 4000.0,
+              "material": "egg",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§a§lTurbo-Trap",
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fwydarzenia wakacyjnego 2026§7!;§8» §7Podczas wystrzelenia Turbotrapu;§8» §fbudujesz prostą pułapkę §7w miejscu eksplozji!",
+              "sellPrice": 4500.0,
+              "enchants": "smite 10",
+              "enchantments": {
+                "smite": 10
+              },
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 50,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 4000.0,
+              "material": "player_head",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4NTUyMmVlODE1ZDExMDU4N2ZmZmM3NDExM2Y0MTlkOTI5NTk4ZTI0NjNiOGNlOWQzOWNhYTlmYjZmZjVhYiJ9fX0\u003d",
+              "unitMode": false,
+              "name": "§3§lBalonik z helem",
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fDnia Dziecka 2026§7!;§8» §7Po aktywacji unosi się, niszcząc;§8» §7wszystkie bloki znajdujące się nad nim",
+              "sellPrice": 4600.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 811,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 4000.0,
+              "material": "player_head",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4NTUyMmVlODE1ZDExMDU4N2ZmZmM3NDExM2Y0MTlkOTI5NTk4ZTI0NjNiOGNlOWQzOWNhYTlmYjZmZjVhYiJ9fX0\u003d",
+              "unitMode": false,
+              "name": "§3§lBalonik z helem",
+              "dyeColor": 10511680,
+              "lore": "§8» §7Jest to przedmiot zdobyty podczas;§8» §fDnia Dziecka 2025§7!;§8» §7Po aktywacji unosi się, niszcząc;§8» §7wszystkie bloki znajdujące się nad nim",
+              "sellPrice": 4600.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 811,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 8000.0,
+              "material": "player_head",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "headTextureValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODUxM2YwZjFkYzA2MzJkYjhmYzFjMjc5MmE2NjI5ZTA5ZDQ3YzdiMTJjNjM4MjRhNzVjOTRiZjRjZDdlODFkYyJ9fX0\u003d",
+              "unitMode": false,
+              "name": "§e§lKostka rubika",
+              "lore": "§8» §7Kostka rubika była do zdobycia;§8» §7w §f2026 roku §7podczas §adnia dziecka;§8» §7Uderz gracza, aby jego ekwipunek;§8» §7został §fprzemieszany!",
+              "sellPrice": 11000.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 1,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            },
+            {
+              "maxPrice": 1999.0,
+              "material": "red_candle",
+              "ignoreCustomModelData": false,
+              "sellCount": 1,
+              "unitMode": false,
+              "name": "§4§lDynamit",
+              "lore": "§8» §7Ten przedmiot umożliwi tobie zniszczenie;§8» §7skały macierzystej! §7Wystarczy kliknąć;§8» §7tylko §cprawy §7przycisk!",
+              "sellPrice": 2399.0,
+              "enchants": "",
+              "enchantments": {},
+              "bannedEnchantsList": [],
+              "buyEnabled": true,
+              "customModelData": 523,
+              "sellEnabled": true,
+              "requiredCount": 1,
+              "minBuyCount": 1,
+              "minSellCount": 1,
+              "bannedLore": ""
+            }
+          ]
+        }
+      }
+    }
+  },
+  "name": "exported",
+  "author": {
+    "minecraftName": "mekol_2",
+    "minecraftUuid": "e8db1736-b366-3baf-9d30-e97d4fde8ac8",
+    "avatarPng": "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\u003d",
+    "createdAt": 1796314947229
+  },
+  "code": "NF-WCNSZPJP"
+}
