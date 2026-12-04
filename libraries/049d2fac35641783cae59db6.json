@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796422119393
+  "updated_at": 1796426086463
 }
