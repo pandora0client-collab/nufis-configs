@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -876,7 +876,7 @@
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
           "Rotation": "Ana",
-          "Players": true,
+          "Players": false,
           "Mobs": true,
           "Animals": true,
           "Cancel sprint": true,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796426604383
+  "updated_at": 1796426695547
 }
