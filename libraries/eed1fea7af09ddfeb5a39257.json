@@ -1495,7 +1495,7 @@
         }
       },
       "Auto Rynek": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796497355266
+  "updated_at": 1796498327940
 }
