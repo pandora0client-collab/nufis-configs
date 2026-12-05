@@ -913,7 +913,7 @@
         }
       },
       "Trap": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 25,
@@ -1213,7 +1213,7 @@
         }
       },
       "Fake Player": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 12,
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796501007951
+  "updated_at": 1796501190701
 }
