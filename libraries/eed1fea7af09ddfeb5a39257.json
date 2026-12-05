@@ -855,7 +855,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -867,7 +867,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Ana",
+          "Rotation": "Snap",
           "Players": false,
           "Mobs": true,
           "Animals": true,
@@ -1776,8 +1776,8 @@
         },
         "additionalBinds": [],
         "options": {
-          "Expand XZ": 0.35,
-          "Expand Y": 0.1,
+          "Expand XZ": 0.9933110581928316,
+          "Expand Y": 1.1094877890996984,
           "Render": true
         }
       },
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796500244714
+  "updated_at": 1796500335821
 }
