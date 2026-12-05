@@ -855,7 +855,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1117,7 +1117,7 @@
         }
       },
       "Freecam": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 19,
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796499407179
+  "updated_at": 1796500244714
 }
