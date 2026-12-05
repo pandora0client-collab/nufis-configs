@@ -1776,8 +1776,8 @@
         },
         "additionalBinds": [],
         "options": {
-          "Expand XZ": 0.9933110581928316,
-          "Expand Y": 1.1094877890996984,
+          "Expand XZ": 3.0,
+          "Expand Y": 0.36437252456915625,
           "Render": true
         }
       },
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796500335821
+  "updated_at": 1796501007951
 }
