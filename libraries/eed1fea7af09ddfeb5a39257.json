@@ -59,7 +59,7 @@
         }
       },
       "Watermark": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1117,7 +1117,7 @@
         }
       },
       "Freecam": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 19,
@@ -1233,7 +1233,7 @@
         }
       },
       "Fake Lag": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 27,
@@ -2149,7 +2149,7 @@
         "options": {}
       },
       "Market HUD": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -2180,7 +2180,7 @@
         },
         "additionalBinds": [],
         "options": {
-          "Watermark": true,
+          "Watermark": false,
           "Chat HUD": true,
           "Hotkeys": true,
           "Target HUD": true,
@@ -2195,7 +2195,7 @@
           "Inventory": true,
           "Notifications": true,
           "Coordinates": true,
-          "Market HUD": true
+          "Market HUD": false
         }
       }
     },
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796499314630
+  "updated_at": 1796499407179
 }
