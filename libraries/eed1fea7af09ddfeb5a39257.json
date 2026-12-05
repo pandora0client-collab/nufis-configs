@@ -1900,7 +1900,7 @@
         }
       },
       "No Delay": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3431,5 +3431,5 @@
       }
     }
   },
-  "updated_at": 1796495686189
+  "updated_at": 1796497355266
 }
