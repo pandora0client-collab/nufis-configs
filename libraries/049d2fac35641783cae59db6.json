@@ -1670,7 +1670,7 @@
         }
       },
       "Auto Totem": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 11,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796581190699
+  "updated_at": 1796581388631
 }
