@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1241,7 +1241,7 @@
         }
       },
       "Fake Lag": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 27,
@@ -3457,5 +3457,5 @@
       }
     }
   },
-  "updated_at": 1796588609597
+  "updated_at": 1796589227981
 }
