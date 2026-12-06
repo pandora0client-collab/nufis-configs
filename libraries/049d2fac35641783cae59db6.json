@@ -1844,7 +1844,7 @@
         "options": {}
       },
       "Reach": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796559952211
+  "updated_at": 1796560043739
 }
