@@ -1891,7 +1891,7 @@
         }
       },
       "Auto Lever": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -1908,7 +1908,7 @@
         }
       },
       "No Delay": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796563200520
+  "updated_at": 1796564044132
 }
