@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -875,7 +875,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "FunTime",
+          "Rotation": "Ana",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -1241,7 +1241,7 @@
         }
       },
       "Fake Lag": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 27,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796584679320
+  "updated_at": 1796584794809
 }
