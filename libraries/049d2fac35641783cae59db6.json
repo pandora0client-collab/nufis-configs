@@ -1030,7 +1030,7 @@
         }
       },
       "Backtrack": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 29,
@@ -1774,7 +1774,7 @@
         }
       },
       "Hit Box": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": -1,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796562812783
+  "updated_at": 1796563000837
 }
