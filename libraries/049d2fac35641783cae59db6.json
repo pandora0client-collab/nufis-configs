@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1030,7 +1030,7 @@
         }
       },
       "Backtrack": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 29,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796585101535
+  "updated_at": 1796585996058
 }
