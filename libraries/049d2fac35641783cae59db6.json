@@ -875,7 +875,7 @@
         "options": {
           "Range": 3.0,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Grim",
+          "Rotation": "FunTime",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -1221,7 +1221,7 @@
         }
       },
       "Fake Player": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 12,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796581098606
+  "updated_at": 1796581190699
 }
