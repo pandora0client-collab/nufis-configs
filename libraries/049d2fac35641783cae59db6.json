@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -875,7 +875,7 @@
         "options": {
           "Range": 4.976676731269363,
           "Pre distance": 10.346971261282846,
-          "Rotation": "Simple",
+          "Rotation": "Snap",
           "Players": true,
           "Mobs": true,
           "Animals": true,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796562528424
+  "updated_at": 1796562622127
 }
