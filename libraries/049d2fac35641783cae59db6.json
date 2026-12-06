@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": false,
+        "enabled": true,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -873,7 +873,7 @@
         },
         "additionalBinds": [],
         "options": {
-          "Range": 3.0,
+          "Range": 4.976676731269363,
           "Pre distance": 10.346971261282846,
           "Rotation": "Default",
           "Players": true,
@@ -3439,5 +3439,5 @@
       }
     }
   },
-  "updated_at": 1796559848188
+  "updated_at": 1796559952211
 }
