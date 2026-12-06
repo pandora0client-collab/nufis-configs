@@ -863,7 +863,7 @@
         }
       },
       "Aura": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 21,
@@ -1030,7 +1030,7 @@
         }
       },
       "Backtrack": {
-        "enabled": true,
+        "enabled": false,
         "favourite": false,
         "activation": "Toggle",
         "key": 29,
@@ -2208,6 +2208,24 @@
       }
     },
     "selectedBlocks": {
+      "Trap": [
+        "minecraft:stone",
+        "minecraft:granite",
+        "minecraft:diorite",
+        "minecraft:andesite",
+        "minecraft:cobblestone",
+        "minecraft:mossy_cobblestone",
+        "minecraft:obsidian",
+        "minecraft:ender_chest",
+        "minecraft:smooth_stone",
+        "minecraft:crying_obsidian",
+        "minecraft:blackstone",
+        "minecraft:tuff",
+        "minecraft:calcite",
+        "minecraft:deepslate",
+        "minecraft:cobbled_deepslate",
+        "minecraft:oak_planks"
+      ],
       "Xray": [
         "minecraft:diamond_ore",
         "minecraft:ancient_debris",
@@ -3439,5 +3457,5 @@
       }
     }
   },
-  "updated_at": 1796585996058
+  "updated_at": 1796586781517
 }
